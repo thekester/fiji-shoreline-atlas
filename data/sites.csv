@@ -1,0 +1,24 @@
+batch,site_id,name,island,first_observation_utc,last_observation_utc,transects_with_series,transects_with_trend,archive_path,atlas_url
+naviti,fji-osm-263581809,,Naviti Island,1990-12-06T21:32:03+00:00,2026-11-26T22:30:42+00:00,13,13,sites/naviti/fji-osm-263581809,https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-263581809
+naviti,fji-osm-263581812,Honeymoon Beach,Naviti Island,1990-12-06T21:32:03+00:00,2026-11-26T22:30:42+00:00,11,11,sites/naviti/fji-osm-263581812,https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-263581812
+naviti,fji-osm-263581819,White Sandy Beach,Naviti Island,1990-12-06T21:32:03+00:00,2026-11-26T22:30:42+00:00,55,55,sites/naviti/fji-osm-263581819,https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-263581819
+naviti,fji-osm-380640192,,Naviti Island,1990-12-06T21:32:03+00:00,2026-11-26T22:30:42+00:00,21,21,sites/naviti/fji-osm-380640192,https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-380640192
+naviti,fji-osm-380640193,,Naviti Island,1990-12-06T21:32:03+00:00,2026-11-26T22:30:42+00:00,14,14,sites/naviti/fji-osm-380640193,https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-380640193
+naviti,fji-osm-380640194,,Naviti Island,1990-12-06T21:32:03+00:00,2026-11-26T22:30:42+00:00,15,15,sites/naviti/fji-osm-380640194,https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-380640194
+naviti,fji-osm-380640195,,Naviti Island,1990-12-06T21:32:03+00:00,2026-11-26T22:30:42+00:00,19,19,sites/naviti/fji-osm-380640195,https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-380640195
+naviti,fji-osm-380640196,,Naviti Island,1990-12-06T21:32:03+00:00,2026-11-26T22:30:42+00:00,28,28,sites/naviti/fji-osm-380640196,https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-380640196
+naviti,fji-osm-380640197,,Naviti Island,1990-12-06T21:32:03+00:00,2026-11-26T22:30:42+00:00,30,30,sites/naviti/fji-osm-380640197,https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-380640197
+naviti,fji-osm-380640199,,Naviti Island,1990-12-06T21:32:03+00:00,2026-11-26T22:30:42+00:00,44,44,sites/naviti/fji-osm-380640199,https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-380640199
+naviti,fji-osm-380640200,,Naviti Island,1990-12-06T21:32:03+00:00,2026-11-26T22:30:42+00:00,21,21,sites/naviti/fji-osm-380640200,https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-380640200
+naviti,fji-osm-380640201,,Naviti Island,1990-12-06T21:32:03+00:00,2026-11-26T22:30:42+00:00,31,31,sites/naviti/fji-osm-380640201,https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-380640201
+naviti,fji-osm-380640203,,Naviti Island,1990-12-06T21:32:03+00:00,2026-11-26T22:30:42+00:00,10,10,sites/naviti/fji-osm-380640203,https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-380640203
+naviti,fji-osm-380643183,,Naviti Island,1990-12-06T21:32:03+00:00,2026-11-26T22:30:42+00:00,21,21,sites/naviti/fji-osm-380643183,https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-380643183
+naviti,fji-osm-380643184,,Naviti Island,1990-12-06T21:32:03+00:00,2026-11-26T22:30:42+00:00,31,31,sites/naviti/fji-osm-380643184,https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-380643184
+naviti,fji-osm-380869266,,Naviti Island,1990-12-06T21:32:03+00:00,2026-11-26T22:30:42+00:00,12,12,sites/naviti/fji-osm-380869266,https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-380869266
+naviti,fji-osm-380869267,,Naviti Island,1990-12-06T21:32:03+00:00,2026-11-26T22:30:42+00:00,11,11,sites/naviti/fji-osm-380869267,https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-380869267
+naviti,fji-osm-385311088,,Naviti Island,1990-12-06T21:32:03+00:00,2026-11-26T22:30:42+00:00,8,8,sites/naviti/fji-osm-385311088,https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-385311088
+naviti,fji-osm-385311091,,Naviti Island,1990-12-06T21:32:03+00:00,2026-11-26T22:30:42+00:00,6,6,sites/naviti/fji-osm-385311091,https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-385311091
+naviti,fji-osm-385311093,,Naviti Island,1990-12-06T21:32:03+00:00,2026-11-26T22:30:42+00:00,52,52,sites/naviti/fji-osm-385311093,https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-385311093
+naviti,fji-osm-385608356,,Naviti Island,1990-12-06T21:32:03+00:00,2026-11-26T22:30:42+00:00,24,24,sites/naviti/fji-osm-385608356,https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-385608356
+naviti,fji-osm-385715359,,Naviti Island,1990-12-06T21:32:03+00:00,2026-11-26T22:30:42+00:00,45,45,sites/naviti/fji-osm-385715359,https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-385715359
+naviti,fji-osm-386544684,,Naviti Island,1990-12-06T21:32:03+00:00,2026-11-21T22:30:45+00:00,12,12,sites/naviti/fji-osm-386544684,https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-386544684

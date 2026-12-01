@@ -1,0 +1,25 @@
+# Fiji Shoreline Atlas
+
+Fiji Shoreline Atlas presents satellite-derived shoreline change along sandy beaches in Fiji. It is an independent research project by Théophile Avenel. [Explore the atlas](https://fiji.tavenel.tech/)
+
+## Download the time series
+
+The **1 December 2026** snapshot covers **23 sites on Naviti Island** and **534 transects** with FES2022 tide-corrected observations. The earliest observation in this release is 6 December 1990 and the latest is 26 November 2026.
+
+| Resource | Contents |
+|---|---|
+| [Data release v0.1.0](https://github.com/thekester/fiji-shoreline-atlas/releases/tag/v0.1.0) | Corrected time series, transect geometries, summaries and checksums |
+| [Site catalogue](data/sites.csv) | Site IDs, observation dates, transect counts and links to the atlas |
+| [Reviewed beach outlines](https://fiji.tavenel.tech/data/fiji/fiji-reviewed-sandy-bands.geojson) | The atlas inventory of 819 reviewed beach sectors across Fiji |
+
+Find a site in the catalogue, then open its `archive_path` inside the ZIP. Each site directory contains `series.csv`, `summary.csv` and `transects.geojson`. [Data dictionary](DATA.md) · [White Sandy Beach example](https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-263581819)
+
+The beach inventory describes the areas mapped for review. The release contains the time series available when the snapshot was taken. The results are provisional. Check the observation counts and geometry flags before using trends in an analysis.
+
+## Citation and credits
+
+Avenel, T. (2026). *Fiji Shoreline Atlas, tide-corrected shoreline time series* (v0.1.0) [Data set]. [Versioned release](https://github.com/thekester/fiji-shoreline-atlas/releases/tag/v0.1.0)
+
+Shorelines are extracted with CoastSat by Kilian Vos and colleagues and corrected for tidal effects using FES2022. [CoastSat paper](https://doi.org/10.1016/j.envsoft.2019.104528) · [Official CoastSat portal](https://coastsat.space/) · [FES2022 documentation](https://www.aviso.altimetry.fr/en/data/products/auxiliary-products/global-tide-fes/release-fes22.html)
+
+The site mapping draws on OpenStreetMap contributors. The reviewed inventory lists its additional imagery sources in its metadata. [OpenStreetMap attribution](https://www.openstreetmap.org/copyright)

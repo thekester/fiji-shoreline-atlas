@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this data snapshot, please cite the versioned release."
+title: "Fiji Shoreline Atlas, tide-corrected shoreline time series"
+type: dataset
+authors:
+  - family-names: Avenel
+    given-names: Théophile
+version: 0.1.0
+date-released: "2026-12-01"
+url: "https://github.com/thekester/fiji-shoreline-atlas/releases/tag/v0.1.0"
