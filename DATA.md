@@ -6,7 +6,7 @@ The release is a snapshot of the atlas results index. The map can show newer res
 
 | Column | Meaning |
 |---|---|
-| `batch` | Processing batch. This release contains the initial Naviti batch. |
+| `batch` | Processing batch. `naviti` identifies the original Naviti processing sites. `reviewed` identifies validated inventory sectors in the Fiji processing batch. |
 | `site_id`, `name`, `island` | Atlas site identifier, beach name where recorded, and island |
 | `first_observation_utc`, `last_observation_utc` | Earliest and latest corrected observation across the site's transects, in UTC |
 | `transects_with_series`, `transects_with_trend` | Number of transects with corrected observations and number with an estimated trend |
