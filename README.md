@@ -21,6 +21,10 @@ The beach inventory describes the areas mapped for review. The release contains 
 
 Avenel, T. (2026). *Fiji Shoreline Atlas, tide-corrected shoreline time series* (v0.2.0) [Data set]. [Versioned release](https://github.com/thekester/fiji-shoreline-atlas/releases/tag/v0.2.0)
 
-Shorelines are extracted with CoastSat by Kilian Vos and colleagues and corrected for tidal effects using FES2022. [CoastSat paper](https://doi.org/10.1016/j.envsoft.2019.104528) · [Official CoastSat portal](https://coastsat.space/) · [FES2022 documentation](https://www.aviso.altimetry.fr/en/data/products/auxiliary-products/global-tide-fes/release-fes22.html)
+Shorelines are extracted with CoastSat by Kilian Vos and colleagues and corrected for tidal effects using FES2022. [CoastSat paper](https://doi.org/10.1016/j.envsoft.2019.104528) · [Official CoastSat portal](https://coastsat.space/)
+
+The FES2022 Tide product was funded by CNES, produced by LEGOS, NOVELTIS and CLS and made freely available by AVISO. [AVISO citation guidance](https://www.aviso.altimetry.fr/en/data/products/auxiliary-products/global-tide-fes/release-fes22.html)
+
+CNES, 2024. *FES2022 (Finite Element Solution) Tidal model* (Version 2024) [Data set]. CNES. [DOI 10.24400/527896/A01-2024.004](https://doi.org/10.24400/527896/A01-2024.004)
 
 The site mapping draws on OpenStreetMap contributors. The reviewed inventory lists its additional imagery sources in its metadata. [OpenStreetMap attribution](https://www.openstreetmap.org/copyright)

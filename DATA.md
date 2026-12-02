@@ -34,6 +34,10 @@ The release is a snapshot of the atlas results index. The map can show newer res
 
 CoastSat extracts shorelines from Landsat and Sentinel-2 imagery. Shoreline positions are measured along transects. Tidal correction uses the predicted FES2022 water level divided by the estimated beach-face slope. For a land-to-sea transect, a negative fitted trend indicates landward movement. A positive trend indicates seaward movement. [CoastSat](https://github.com/kvos/CoastSat) · [Slope method](https://doi.org/10.1029/2020GL088365)
 
+The FES2022 Tide product was funded by CNES, produced by LEGOS, NOVELTIS and CLS and made freely available by AVISO. [AVISO citation guidance](https://www.aviso.altimetry.fr/en/data/products/auxiliary-products/global-tide-fes/release-fes22.html)
+
+CNES, 2024. *FES2022 (Finite Element Solution) Tidal model* (Version 2024) [Data set]. CNES. [DOI 10.24400/527896/A01-2024.004](https://doi.org/10.24400/527896/A01-2024.004)
+
 The linear trend requires at least 30 corrected observations spanning at least three years. Check the observation period, geometry flag and individual positions when interpreting a trend. The map draws flagged transects with dashed lines.
 
 The initial Naviti processing batch uses its own site geometries. Where a site has since been divided into smaller sectors in the reviewed inventory, the published series refers to the original processing site.
