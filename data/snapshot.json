@@ -1,9 +1,9 @@
 {
-  "version": "0.2.0",
-  "snapshot_at_utc": "2026-12-02T08:22:22+00:00",
+  "version": "0.3.0",
+  "snapshot_at_utc": "2026-12-03T23:22:11+00:00",
   "results_index": {
     "url": "https://fiji.tavenel.tech/data/fiji/fiji-fes2022-results.json",
-    "sha256": "a5631790824a6928bb80d93280571263efb163d37df5940c48a7d975967ada7d"
+    "sha256": "f082c63a7cf410a3a79cd92dcceceae2bbbdae1cb2b7ce18bd87770287ac20fb"
   },
   "reviewed_inventory": {
     "url": "https://fiji.tavenel.tech/data/fiji/fiji-reviewed-sandy-bands.geojson",
@@ -12,13 +12,13 @@
   },
   "sites_by_batch": {
     "naviti": 32,
-    "reviewed": 20
+    "reviewed": 126
   },
-  "sites": 52,
-  "transects_with_series": 1255,
-  "transects_with_trend": 1255,
-  "first_observation_utc": "1990-12-06T21:32:03+00:00",
-  "last_observation_utc": "2026-11-30T22:09:53+00:00",
+  "sites": 158,
+  "transects_with_series": 3604,
+  "transects_with_trend": 3604,
+  "first_observation_utc": "1990-12-06T21:31:39+00:00",
+  "last_observation_utc": "2026-12-01T22:31:14+00:00",
   "packages": {
     "sites/naviti/fji-osm-263581809": {
       "series.csv": {
@@ -746,6 +746,1490 @@
       "transects.geojson": {
         "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-12065ce9-180f-400a-83c4-01c19cffe19b/dffec4bf81fe1221/transects.geojson",
         "sha256": "2bb0a7d36053cbbc85459483ff5fddf367ee8dc86cacbef851656215dc893984"
+      }
+    },
+    "sites/reviewed/fji-manuel-1383ced7-8f9c-42ee-aa5e-82b6310d0409": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-1383ced7-8f9c-42ee-aa5e-82b6310d0409/74fc871abb7c8d91/series.csv",
+        "sha256": "d3a4db7eceecdfa916bd04fa35ddcdb73eb637799a0f2919a91de35deb8731c4"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-1383ced7-8f9c-42ee-aa5e-82b6310d0409/74fc871abb7c8d91/summary.csv",
+        "sha256": "228ecc39462bd8aa38063d023dfd46d7c21b2731793371f6517e6cee6409848c"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-1383ced7-8f9c-42ee-aa5e-82b6310d0409/74fc871abb7c8d91/transects.geojson",
+        "sha256": "a33590d1f862d65a1e4d1c990bc183ece9258ccd007775fbde912244e3fbb9c0"
+      }
+    },
+    "sites/reviewed/fji-manuel-14dc6de9-0689-45b2-871f-e3196269c52d": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-14dc6de9-0689-45b2-871f-e3196269c52d/1d1158981b8dcf9b/series.csv",
+        "sha256": "e30d5f2cdaf11563afaa4f271942a418ec37001f91b9b72780b0f417d0bc914c"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-14dc6de9-0689-45b2-871f-e3196269c52d/1d1158981b8dcf9b/summary.csv",
+        "sha256": "9f2fe64d96559140de1bea2b627dbb9a0635751fd79a0e9e63ec5cf1fc5ea592"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-14dc6de9-0689-45b2-871f-e3196269c52d/1d1158981b8dcf9b/transects.geojson",
+        "sha256": "3698fd3670d7f9ab1ff8bda24fa9c395c158d5f3e7576f635c0b15d896089f32"
+      }
+    },
+    "sites/reviewed/fji-manuel-17127160-2c4b-43af-b6c5-c102fe47b9df": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-17127160-2c4b-43af-b6c5-c102fe47b9df/dcf34b5863511fdd/series.csv",
+        "sha256": "9d9d2ee5673c654ed473dd1b60c01db617c1fa008e45c0df4421538195e2031e"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-17127160-2c4b-43af-b6c5-c102fe47b9df/dcf34b5863511fdd/summary.csv",
+        "sha256": "022e5e8e198023908a0bdc3edaddd14a5002cef3a2675803acab1916c5c9bfa1"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-17127160-2c4b-43af-b6c5-c102fe47b9df/dcf34b5863511fdd/transects.geojson",
+        "sha256": "b4e2bd24b6cd5a85e5bbf75c6af4219330a66e8daceb946ef8a41f50f636d3a3"
+      }
+    },
+    "sites/reviewed/fji-manuel-1791e503-d1d7-452b-8c87-c40d000671c8": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-1791e503-d1d7-452b-8c87-c40d000671c8/e3d595307505742a/series.csv",
+        "sha256": "4f6d78d44b80b255abf4ce6409f238b4cb7b847de8b8210596559cb7f37f3515"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-1791e503-d1d7-452b-8c87-c40d000671c8/e3d595307505742a/summary.csv",
+        "sha256": "4ccc74e113d002389a169e15527afeadceb92b40b2564d7b18338290cd894e7a"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-1791e503-d1d7-452b-8c87-c40d000671c8/e3d595307505742a/transects.geojson",
+        "sha256": "e247b3931e7b0c71f1d3a90e864b51e18543ce1c88978555270b4c3cba24db45"
+      }
+    },
+    "sites/reviewed/fji-manuel-17971eb5-d964-41b7-9f66-b6c4735c32ab": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-17971eb5-d964-41b7-9f66-b6c4735c32ab/e2d8e33f37ab3818/series.csv",
+        "sha256": "e9ec75b941496bee79691cb18111fbbcea76c67c40876b3fc2072ce3b407bc69"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-17971eb5-d964-41b7-9f66-b6c4735c32ab/e2d8e33f37ab3818/summary.csv",
+        "sha256": "c6a7bd8617f9efd3a53cfae1d9641d062f761a08639c10859047145368e66215"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-17971eb5-d964-41b7-9f66-b6c4735c32ab/e2d8e33f37ab3818/transects.geojson",
+        "sha256": "457c0d5e95d3f04d63bb6025b8fbc232153225c5f1b74bda1ac33c69731312b5"
+      }
+    },
+    "sites/reviewed/fji-manuel-17b64078-c0a9-429d-adda-266dd72283fe": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-17b64078-c0a9-429d-adda-266dd72283fe/4a57214bc725e32c/series.csv",
+        "sha256": "1f0292fecea003ce834dfd09fe0a5e441ac32b457f860921580f613ce136e4cf"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-17b64078-c0a9-429d-adda-266dd72283fe/4a57214bc725e32c/summary.csv",
+        "sha256": "f279733f3491f2119a094b6f225594529479cbc1517c64da3db221f12fd74cf6"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-17b64078-c0a9-429d-adda-266dd72283fe/4a57214bc725e32c/transects.geojson",
+        "sha256": "6d76522b88229eda21bf0b0c9fdad5c5c850ded8c3635b9a0c3e50f3e4f6d9ee"
+      }
+    },
+    "sites/reviewed/fji-manuel-1bba9ac6-6344-479e-8225-cbd2ea79298d": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-1bba9ac6-6344-479e-8225-cbd2ea79298d/18bb00ac36ce5cba/series.csv",
+        "sha256": "d5dd1519f9b4018668aa16bad057d772e9591ab9ee1925270d0735e18c17c4e2"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-1bba9ac6-6344-479e-8225-cbd2ea79298d/18bb00ac36ce5cba/summary.csv",
+        "sha256": "76f062db1af57535c58d4cecedffdf567d64f75b043b6dab7996ef958da4f55f"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-1bba9ac6-6344-479e-8225-cbd2ea79298d/18bb00ac36ce5cba/transects.geojson",
+        "sha256": "d992425d0bc3546bcf5f4ba79c3edcc3a591e9a7ae243ed1c91d78fff4d36d91"
+      }
+    },
+    "sites/reviewed/fji-manuel-1d6b0992-3824-456b-8920-abf839903173": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-1d6b0992-3824-456b-8920-abf839903173/df541a72d4c6f035/series.csv",
+        "sha256": "532b4bb9124f9677ec8734cf5f3272a2ce84d24bd731c1663cb98e4d1ad15a24"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-1d6b0992-3824-456b-8920-abf839903173/df541a72d4c6f035/summary.csv",
+        "sha256": "927c08bfa75463fee332b230ef5fa850d0ac3e6b93e393c0d24a046a794c5648"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-1d6b0992-3824-456b-8920-abf839903173/df541a72d4c6f035/transects.geojson",
+        "sha256": "21c85fb9a6b54e70d968aee5651e650262f339400380fd92af5b44cf2faca9e7"
+      }
+    },
+    "sites/reviewed/fji-manuel-1e0bb955-3b1e-4acd-a8e4-a8561e3700cd": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-1e0bb955-3b1e-4acd-a8e4-a8561e3700cd/69855a53bc226d18/series.csv",
+        "sha256": "7875a48c514403c78eee6a93d37c811c4abac294927ca04ed1268609af45412d"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-1e0bb955-3b1e-4acd-a8e4-a8561e3700cd/69855a53bc226d18/summary.csv",
+        "sha256": "f85b943dc7429064ff8080cb5021cfbe3530a8fe1ec2b7e75650e68bcd70bdb3"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-1e0bb955-3b1e-4acd-a8e4-a8561e3700cd/69855a53bc226d18/transects.geojson",
+        "sha256": "af908d727a9bbac32bd6e00dfb8fcc853c7aab3bfd2cb601c881925d1497ecfd"
+      }
+    },
+    "sites/reviewed/fji-manuel-1f718707-8738-450e-ab62-c5775e86c9d3": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-1f718707-8738-450e-ab62-c5775e86c9d3/871393686481bde7/series.csv",
+        "sha256": "c8d878fa076787ac02d67cb9d7d05dd6847266dd99489696cc8cab8b3c1efcd1"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-1f718707-8738-450e-ab62-c5775e86c9d3/871393686481bde7/summary.csv",
+        "sha256": "bd2bc5c521ce287ce527a6640179f19661685796b33b7e045f285187aa6f5a12"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-1f718707-8738-450e-ab62-c5775e86c9d3/871393686481bde7/transects.geojson",
+        "sha256": "8bd2151f87f9038fb49b241b87a5f8f0f6f7269ef52cdb11fe1f52bf3a1ad6bf"
+      }
+    },
+    "sites/reviewed/fji-manuel-21f2e470-623c-49b2-92c4-3d15f403bae5": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-21f2e470-623c-49b2-92c4-3d15f403bae5/70b88e0cefffd3c4/series.csv",
+        "sha256": "3daf83179c6730a5898cfabeac0e75a711082c7bf741fe12316d2412fc7ceef1"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-21f2e470-623c-49b2-92c4-3d15f403bae5/70b88e0cefffd3c4/summary.csv",
+        "sha256": "7fa25050c92cd9619e84d4a58b7e88828ae55e2abe30e7c452838088502d6961"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-21f2e470-623c-49b2-92c4-3d15f403bae5/70b88e0cefffd3c4/transects.geojson",
+        "sha256": "4e6152ed5dcc0ab8783618ac5500695b0e9d31b1383b6af268c71fec83c2fc6f"
+      }
+    },
+    "sites/reviewed/fji-manuel-2235a3e2-b91b-4c57-b54a-5e2c764b2b4c-s01": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-2235a3e2-b91b-4c57-b54a-5e2c764b2b4c-s01/2ec4f76347c83597/series.csv",
+        "sha256": "46f68e8662df00523adcb224206cae7ca36174820247b78400ca09a5bdc2263e"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-2235a3e2-b91b-4c57-b54a-5e2c764b2b4c-s01/2ec4f76347c83597/summary.csv",
+        "sha256": "a98d1735283b43a1178cb618d20ae02e2ff1c979857198823c726fa7e08943ec"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-2235a3e2-b91b-4c57-b54a-5e2c764b2b4c-s01/2ec4f76347c83597/transects.geojson",
+        "sha256": "cf00497b91308cfcd8efb8761f4dfb666295691b10758d9ecb9cd6b0f35b7117"
+      }
+    },
+    "sites/reviewed/fji-manuel-2235a3e2-b91b-4c57-b54a-5e2c764b2b4c-s02": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-2235a3e2-b91b-4c57-b54a-5e2c764b2b4c-s02/b5b9e190cfa52d95/series.csv",
+        "sha256": "79bb2083168c2ec74a44dcbe241cf415fac4aa1a3091aea322d3cfcfc11c6338"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-2235a3e2-b91b-4c57-b54a-5e2c764b2b4c-s02/b5b9e190cfa52d95/summary.csv",
+        "sha256": "3f66e9617c38b9bcfd43d753ecd9beceb9cd90d070d12d59cf809a8fea4f2a46"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-2235a3e2-b91b-4c57-b54a-5e2c764b2b4c-s02/b5b9e190cfa52d95/transects.geojson",
+        "sha256": "9dbe30a0d37a2e48034f81c7000711b3ce29ff2e7e5e8f210a3bbea9a32a3575"
+      }
+    },
+    "sites/reviewed/fji-manuel-2267e104-ef37-46e9-938f-425e3eaeaf29": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-2267e104-ef37-46e9-938f-425e3eaeaf29/f4b9ff80c09d42b0/series.csv",
+        "sha256": "640580a6bbeb4b41a96c2e11bb6c0fafa3080b0ceb1958366a9cd96c3be399f6"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-2267e104-ef37-46e9-938f-425e3eaeaf29/f4b9ff80c09d42b0/summary.csv",
+        "sha256": "0f4ef02daf116165d796388f09205365ed34dab10d1d680ba11a8ed75e2cade3"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-2267e104-ef37-46e9-938f-425e3eaeaf29/f4b9ff80c09d42b0/transects.geojson",
+        "sha256": "0fd65c5628a536f0ae72208c64ea0206e4f48556c701be67bc04b788422237bf"
+      }
+    },
+    "sites/reviewed/fji-manuel-228d6ca6-736c-4457-9857-d84a83b98a5c": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-228d6ca6-736c-4457-9857-d84a83b98a5c/59aae1670a2f650d/series.csv",
+        "sha256": "108f4a6ed282e9bc358fc75c23c1b5bdb1548e474b1c56210f896e3794a34629"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-228d6ca6-736c-4457-9857-d84a83b98a5c/59aae1670a2f650d/summary.csv",
+        "sha256": "9695b33562688775c04628c45bf7e735c99ee95be65135d5b6989d5c8543913f"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-228d6ca6-736c-4457-9857-d84a83b98a5c/59aae1670a2f650d/transects.geojson",
+        "sha256": "5275dc18d1c4d3c9a4a40a888c7c150873e160da26f272713e760b656666d68a"
+      }
+    },
+    "sites/reviewed/fji-manuel-24ff6f0d-faf8-4ae4-b443-e1b6f63cf25e": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-24ff6f0d-faf8-4ae4-b443-e1b6f63cf25e/522ef3cb0bf3db7a/series.csv",
+        "sha256": "d65bb9e11e4b39c27360283de8806719d2f18f8ed7e3cb0f980fd126abb72f5d"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-24ff6f0d-faf8-4ae4-b443-e1b6f63cf25e/522ef3cb0bf3db7a/summary.csv",
+        "sha256": "b5ab262b967b1bfd63483ebb0a96cc8d1f5331a591cbabd9a08aace2fd3f9a11"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-24ff6f0d-faf8-4ae4-b443-e1b6f63cf25e/522ef3cb0bf3db7a/transects.geojson",
+        "sha256": "4b159c7ca90ef0ba15c068eade1aaab2d8491e1cb3641c639a1d9aa5c5e290c6"
+      }
+    },
+    "sites/reviewed/fji-manuel-261e10a4-9a8d-428e-b032-e3f0e590d924": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-261e10a4-9a8d-428e-b032-e3f0e590d924/4ec96abff69f5908/series.csv",
+        "sha256": "fc58537d4d1cc20595c6985b8f7c8770666edfeb907c014426ef4d23685c05b8"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-261e10a4-9a8d-428e-b032-e3f0e590d924/4ec96abff69f5908/summary.csv",
+        "sha256": "810a11dc485f0154bfbd2ddd0ce8e5299ed142ab422e4e2cf2e00d97a4c66f40"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-261e10a4-9a8d-428e-b032-e3f0e590d924/4ec96abff69f5908/transects.geojson",
+        "sha256": "d42f728707d551c32687735fac7789129cb25d1f16581c6e8df7c931718db0ee"
+      }
+    },
+    "sites/reviewed/fji-manuel-28d176aa-7ff3-4c34-a987-42b0917f8bef": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-28d176aa-7ff3-4c34-a987-42b0917f8bef/60f76dd2e7f485ea/series.csv",
+        "sha256": "9dc7d233a6c84c4c29c0531c41ec8533bdc53f072bfff45d81fc52b45b7633fa"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-28d176aa-7ff3-4c34-a987-42b0917f8bef/60f76dd2e7f485ea/summary.csv",
+        "sha256": "e5982e737062d21dcf625e4dadd87e7c2eb5b537313d709f670a898d46bbd293"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-28d176aa-7ff3-4c34-a987-42b0917f8bef/60f76dd2e7f485ea/transects.geojson",
+        "sha256": "eb9e1dfe5f7fc18e764fc6c8f91b63334bb9a950d88e9b99732ebabcc9609225"
+      }
+    },
+    "sites/reviewed/fji-manuel-29ed4b35-7eea-418a-94b9-9b7a18ed0484": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-29ed4b35-7eea-418a-94b9-9b7a18ed0484/904335a5f50290cd/series.csv",
+        "sha256": "8c4b10190cbccb3a2d4316220cf4c76cb2dad576237763d19c2ec4ea66b1d77b"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-29ed4b35-7eea-418a-94b9-9b7a18ed0484/904335a5f50290cd/summary.csv",
+        "sha256": "fe8dd44ae6e25e60ef6a83e82c16fb070cfd57db5387823a4a1b24b5df08964f"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-29ed4b35-7eea-418a-94b9-9b7a18ed0484/904335a5f50290cd/transects.geojson",
+        "sha256": "845c4123360ae5cdf5270f6d087f13eac2aa3304fe7a89868fdd612ff223a71a"
+      }
+    },
+    "sites/reviewed/fji-manuel-2a43c0d3-0677-4cc9-95de-0b03ef83ba3e": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-2a43c0d3-0677-4cc9-95de-0b03ef83ba3e/7b0a847f0ac23b27/series.csv",
+        "sha256": "d95b76872f4cfef358a92db34018253268e9286cfec405f898d1419d12dd1c11"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-2a43c0d3-0677-4cc9-95de-0b03ef83ba3e/7b0a847f0ac23b27/summary.csv",
+        "sha256": "974be8b0036a95683f1a9dd4081385e4807acd80c48993b3426db471e70d7003"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-2a43c0d3-0677-4cc9-95de-0b03ef83ba3e/7b0a847f0ac23b27/transects.geojson",
+        "sha256": "9f5c88288124d852a1951277661ec9178e7b9781689ab3b8e7470f79cd7a6d9c"
+      }
+    },
+    "sites/reviewed/fji-manuel-2f189a70-0d5e-4405-9797-e01567bf377d": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-2f189a70-0d5e-4405-9797-e01567bf377d/180a166a18271731/series.csv",
+        "sha256": "063d0301dd05b59d7ac3881b738b63bfadec277e0ed1bfd059cf72424c354303"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-2f189a70-0d5e-4405-9797-e01567bf377d/180a166a18271731/summary.csv",
+        "sha256": "e9b28a9f720bfdd7545204b796c19ff40106ebc76e3834cdcd0b1c5f1da73e54"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-2f189a70-0d5e-4405-9797-e01567bf377d/180a166a18271731/transects.geojson",
+        "sha256": "f95b24fc66a35fa81f1fe72bf13ea78d33811ee095d05103df2db007ddc29153"
+      }
+    },
+    "sites/reviewed/fji-manuel-2f3f862b-3394-4202-96cb-05b09971ec88": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-2f3f862b-3394-4202-96cb-05b09971ec88/8ac3ef131ed4ce22/series.csv",
+        "sha256": "594e6848eabd8242c08f4a1abe2683682fdd3e495ca73a882d34c15e033befd7"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-2f3f862b-3394-4202-96cb-05b09971ec88/8ac3ef131ed4ce22/summary.csv",
+        "sha256": "0653e79030ee4d777f19f7a7671f1635b4ee2ae4a712dc5e2002c9f88871bbfd"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-2f3f862b-3394-4202-96cb-05b09971ec88/8ac3ef131ed4ce22/transects.geojson",
+        "sha256": "a5afb0de0cb9a7b112a7d95ce0daa7446da04be58b13873c4bc9140d5ec61616"
+      }
+    },
+    "sites/reviewed/fji-manuel-2f6e7cb3-2d1b-44b7-abd6-749a92725cd3": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-2f6e7cb3-2d1b-44b7-abd6-749a92725cd3/23d49e0ebc3eb952/series.csv",
+        "sha256": "560db2d1205a68bc453efa9b8d99202461d3b23d767c9eda09d47b0cb6682ffa"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-2f6e7cb3-2d1b-44b7-abd6-749a92725cd3/23d49e0ebc3eb952/summary.csv",
+        "sha256": "f467b3ac85582b37282df4eb608d82372796692e910e90b4aae6f95fb5ba42a3"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-2f6e7cb3-2d1b-44b7-abd6-749a92725cd3/23d49e0ebc3eb952/transects.geojson",
+        "sha256": "84858143eb3fe5a1ce977873b037d41f6ab97534c703876c333130b7d98f624c"
+      }
+    },
+    "sites/reviewed/fji-manuel-34a292c7-c4c4-420e-be6d-f17cc45bee36": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-34a292c7-c4c4-420e-be6d-f17cc45bee36/9de727ad468bdac1/series.csv",
+        "sha256": "236f40c68bc03468a8398835585e5ccae121337b4b6d43cd9ad3cce9172259d6"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-34a292c7-c4c4-420e-be6d-f17cc45bee36/9de727ad468bdac1/summary.csv",
+        "sha256": "b18e2ed82ff499384d6696596609616408f1e57ecad11b6c1174523a335d902f"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-34a292c7-c4c4-420e-be6d-f17cc45bee36/9de727ad468bdac1/transects.geojson",
+        "sha256": "3f34e38da12750517ad7192f983c049e58f577ff6bafcb2804a22f6c614ebb93"
+      }
+    },
+    "sites/reviewed/fji-manuel-3712739d-164c-4e1e-bb5c-d83320f0b177": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-3712739d-164c-4e1e-bb5c-d83320f0b177/7e73f062d08084f1/series.csv",
+        "sha256": "5f7b75b0694ec468776dccd6e28c358f99c16ced854b43753b2c1bdb094c44f0"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-3712739d-164c-4e1e-bb5c-d83320f0b177/7e73f062d08084f1/summary.csv",
+        "sha256": "bdf15de50a5cc0f11f4ff1b8414fc5fa946dc9b72c615f262b10ca6d1426fca0"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-3712739d-164c-4e1e-bb5c-d83320f0b177/7e73f062d08084f1/transects.geojson",
+        "sha256": "e63668ae228125263e2734c7be18940d0440cde1588b94c7563dbcf053250537"
+      }
+    },
+    "sites/reviewed/fji-manuel-3ab6199d-f4fb-42bd-898a-07354cdc0c51": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-3ab6199d-f4fb-42bd-898a-07354cdc0c51/f8e7f673ccbf2a3c/series.csv",
+        "sha256": "09eed1578c612392cfa9c28dabf13523b7c58d437e8efe4e6c1a022157e0242a"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-3ab6199d-f4fb-42bd-898a-07354cdc0c51/f8e7f673ccbf2a3c/summary.csv",
+        "sha256": "66b59c6445998ebe366f6777a098172c21a08498efed49c8f27464f4a04df06c"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-3ab6199d-f4fb-42bd-898a-07354cdc0c51/f8e7f673ccbf2a3c/transects.geojson",
+        "sha256": "8d552713366bf3d8ee86b10ef081a07713788ced37754c6d65426aeb26ec3aba"
+      }
+    },
+    "sites/reviewed/fji-manuel-3bae1194-06bf-4b63-bdd9-cc4766202ce8": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-3bae1194-06bf-4b63-bdd9-cc4766202ce8/f44918c05b06252f/series.csv",
+        "sha256": "e6abde276e0f8293acdd960c3546c6227b48b3d9e89c12b6326de532b55a0bec"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-3bae1194-06bf-4b63-bdd9-cc4766202ce8/f44918c05b06252f/summary.csv",
+        "sha256": "7b7c5cec213677c06f49d94147d9cde142e9a8c418a9b803ead2ff8bacce0022"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-3bae1194-06bf-4b63-bdd9-cc4766202ce8/f44918c05b06252f/transects.geojson",
+        "sha256": "eadeb9833b11057f78520d1023224bc2c4cf6c30f371a791fbd86d9be3c55c9f"
+      }
+    },
+    "sites/reviewed/fji-manuel-3c079953-6190-4f65-8efa-7243c95f4dce": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-3c079953-6190-4f65-8efa-7243c95f4dce/6e0a08dc24654e4f/series.csv",
+        "sha256": "02af77994eb65298eafc226bcacf7c6a19b7b4d29d09a8c569603f37c6d6cc42"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-3c079953-6190-4f65-8efa-7243c95f4dce/6e0a08dc24654e4f/summary.csv",
+        "sha256": "78b2c51bd1a6d616b063bd331721df2398e1c7722f92a95a86bb8836654d827c"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-3c079953-6190-4f65-8efa-7243c95f4dce/6e0a08dc24654e4f/transects.geojson",
+        "sha256": "9000ac2c5b4a3c049f8732713063747faccdf082f91f99c9e57a6bf41ee3dbf9"
+      }
+    },
+    "sites/reviewed/fji-manuel-3c926fb0-2ce3-4607-a3dc-05520e1fdab0": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-3c926fb0-2ce3-4607-a3dc-05520e1fdab0/ef69f4a63c8339ef/series.csv",
+        "sha256": "4ab51ca5cf01a690f39a9642356e3c18615ca08265927e2e7ecd4be3eee58303"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-3c926fb0-2ce3-4607-a3dc-05520e1fdab0/ef69f4a63c8339ef/summary.csv",
+        "sha256": "716463fa6e076806b7fd94a251a92b7d78821548dd368033f20f894dd15448a4"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-3c926fb0-2ce3-4607-a3dc-05520e1fdab0/ef69f4a63c8339ef/transects.geojson",
+        "sha256": "a78c39c731bed072cfa322753da460026133d5a4070bded389472293112e3a5b"
+      }
+    },
+    "sites/reviewed/fji-manuel-413dc8b1-4f0a-4a51-aef3-3970b3559581": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-413dc8b1-4f0a-4a51-aef3-3970b3559581/44264492e3640fc4/series.csv",
+        "sha256": "b9f4e8488ae6cf093ec45aefe5ecdf07e45efd9e96680c29f33943eea00963a2"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-413dc8b1-4f0a-4a51-aef3-3970b3559581/44264492e3640fc4/summary.csv",
+        "sha256": "bd709f7e673bd309c99f6aef9c646f4e54479072984f8058b0e202d029525efa"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-413dc8b1-4f0a-4a51-aef3-3970b3559581/44264492e3640fc4/transects.geojson",
+        "sha256": "8c25985062b415d7f273bb3adedd160e36f25100586e32ddac1bef56f8389160"
+      }
+    },
+    "sites/reviewed/fji-manuel-42837ea9-dacb-4d97-958b-f256740ff6e4": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-42837ea9-dacb-4d97-958b-f256740ff6e4/623363b96357c5bd/series.csv",
+        "sha256": "955156de0acc9c9cfb1cbceeb9790ee593fbb848198dfa096e0fdf679f98933b"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-42837ea9-dacb-4d97-958b-f256740ff6e4/623363b96357c5bd/summary.csv",
+        "sha256": "3effd0fc7c08696b249a69f260bbcdb951e5b621050cd6d536605f531e5576be"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-42837ea9-dacb-4d97-958b-f256740ff6e4/623363b96357c5bd/transects.geojson",
+        "sha256": "4a6e14a127a0edf1600e5afd9d652c2c981dc14d864f5ced45b515d278ff940e"
+      }
+    },
+    "sites/reviewed/fji-manuel-4398d057-70b5-40fb-9e48-bffda1e027b4": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-4398d057-70b5-40fb-9e48-bffda1e027b4/2279bb70c5f01dca/series.csv",
+        "sha256": "24227e25a54b3437991bdb132ad00949ecf5a643f2eafe914165fb6866517ada"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-4398d057-70b5-40fb-9e48-bffda1e027b4/2279bb70c5f01dca/summary.csv",
+        "sha256": "0f72940a43564496a6a9d5d0bb410fa89cc3aea8d0ee9c2b799522292579eb0f"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-4398d057-70b5-40fb-9e48-bffda1e027b4/2279bb70c5f01dca/transects.geojson",
+        "sha256": "c2800671f9b8d0a2c15b4805338fe512fc76af8da3df894ab0f2dc6fde7145fe"
+      }
+    },
+    "sites/reviewed/fji-manuel-453c5501-e352-431e-8327-2939a65e67d1": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-453c5501-e352-431e-8327-2939a65e67d1/6514dfaaa7ba2832/series.csv",
+        "sha256": "bbab408b109217007652fdb1daa66e516339441e79cccac145347fc3ebefd518"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-453c5501-e352-431e-8327-2939a65e67d1/6514dfaaa7ba2832/summary.csv",
+        "sha256": "b9048ecb27ffa14256fb1abe94716f10d8a6107489a518200e4b3a49779b3637"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-453c5501-e352-431e-8327-2939a65e67d1/6514dfaaa7ba2832/transects.geojson",
+        "sha256": "c6d5034f0edf76d353c019f59a8533d4359e50c67a0522349c9cdab60ff75edd"
+      }
+    },
+    "sites/reviewed/fji-manuel-45ba42b3-005b-4ed7-bc05-6e1017b2648b": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-45ba42b3-005b-4ed7-bc05-6e1017b2648b/b06a5a0f77d9eac0/series.csv",
+        "sha256": "7d13f76d86a671d0964abc69cb21f43c090d7addf192647f5bd3ba3cd41e85a0"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-45ba42b3-005b-4ed7-bc05-6e1017b2648b/b06a5a0f77d9eac0/summary.csv",
+        "sha256": "51aa70d233b765422d487cf6057a561f5da3ba7f5b808515ce7fc9b3704440fe"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-45ba42b3-005b-4ed7-bc05-6e1017b2648b/b06a5a0f77d9eac0/transects.geojson",
+        "sha256": "97b7cb2033a228162bc405d35ab1eb344e9316498184ed0ab515dc07a7bd5229"
+      }
+    },
+    "sites/reviewed/fji-manuel-45cb1a48-5358-4955-9758-50aa18c38ab0": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-45cb1a48-5358-4955-9758-50aa18c38ab0/43ca250eff3948fa/series.csv",
+        "sha256": "37a1100a7841ae401df2f263b891cb6647d8675ce19a9d5ebbaaf2782fe49832"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-45cb1a48-5358-4955-9758-50aa18c38ab0/43ca250eff3948fa/summary.csv",
+        "sha256": "4a1eed7450993d73fb66fd420790afe1bdd784f5a1701387be378e5e89605904"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-45cb1a48-5358-4955-9758-50aa18c38ab0/43ca250eff3948fa/transects.geojson",
+        "sha256": "3360d4925279c3ce72c38a88d253079bf61b813abb6c99ec3ab4e047a0e08c98"
+      }
+    },
+    "sites/reviewed/fji-manuel-46a6242b-496b-4e1d-907a-ce9ad77f36c4": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-46a6242b-496b-4e1d-907a-ce9ad77f36c4/51b2de0f4305b786/series.csv",
+        "sha256": "087fe3d0284e629b6108eb0be42137b69feccdbfbf6e7cb38141ec8f4e0d1cb7"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-46a6242b-496b-4e1d-907a-ce9ad77f36c4/51b2de0f4305b786/summary.csv",
+        "sha256": "bed30674eb8a6931c42df69041843ef6942cfec188501bc32be668190848513f"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-46a6242b-496b-4e1d-907a-ce9ad77f36c4/51b2de0f4305b786/transects.geojson",
+        "sha256": "a6b1d12326504a66b153574a8779fe142fe3358cf800edadd52759814b8826ff"
+      }
+    },
+    "sites/reviewed/fji-manuel-48db6973-c977-4d49-992c-eff7c60daf6a": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-48db6973-c977-4d49-992c-eff7c60daf6a/5bad7caeff8f7857/series.csv",
+        "sha256": "d34dc277cc60b246cc49557d72980d5a228fa92304e958aa59f57a1a1774a055"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-48db6973-c977-4d49-992c-eff7c60daf6a/5bad7caeff8f7857/summary.csv",
+        "sha256": "2dd1ff3b4a1da35ebcfe4783913d1ceeb23eb85b347e087b258400274703d7a5"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-48db6973-c977-4d49-992c-eff7c60daf6a/5bad7caeff8f7857/transects.geojson",
+        "sha256": "2f48c58e3135cca1e9d955c1171a1866c45abe7136e3da39ed53cd10fd6ab6d6"
+      }
+    },
+    "sites/reviewed/fji-manuel-4931199a-b9c8-4d20-9248-d7773eb65f2f": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-4931199a-b9c8-4d20-9248-d7773eb65f2f/3b0e02395591f846/series.csv",
+        "sha256": "8a979cf958f705d664cea6c425c95b22cc4f8a68936e0c6719e83d2cd00736c6"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-4931199a-b9c8-4d20-9248-d7773eb65f2f/3b0e02395591f846/summary.csv",
+        "sha256": "82d82931ba20e09606039547bd59dfc122747a3ec90f016f2998e4f9ffa8f0aa"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-4931199a-b9c8-4d20-9248-d7773eb65f2f/3b0e02395591f846/transects.geojson",
+        "sha256": "7953035e71d71b5e322630b53640849087654619812362f39ca8c8810574af96"
+      }
+    },
+    "sites/reviewed/fji-manuel-4967d9b7-79ac-4e45-bb66-91bdbe08ec81": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-4967d9b7-79ac-4e45-bb66-91bdbe08ec81/7e01edc0ac6fee48/series.csv",
+        "sha256": "5a114f7849f952f1bce879359a5a389ae0fb4803d9aac57152e5d4e6b4f3e4cb"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-4967d9b7-79ac-4e45-bb66-91bdbe08ec81/7e01edc0ac6fee48/summary.csv",
+        "sha256": "2096c3c675ed31666164f856d1d663eea533999b0fc57d67172e513b21895cb1"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-4967d9b7-79ac-4e45-bb66-91bdbe08ec81/7e01edc0ac6fee48/transects.geojson",
+        "sha256": "735fae37973f640a662bbfd7e1a7131e3d995631a1deebf12d1740d21dbe5fd9"
+      }
+    },
+    "sites/reviewed/fji-manuel-4f179fd1-e01a-491d-a6fe-76d2f7a7f42e": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-4f179fd1-e01a-491d-a6fe-76d2f7a7f42e/ef7edd1215c1dcdc/series.csv",
+        "sha256": "4ed76f34a7becadf9b95410903937108c0ec3dbfb8677dbac71254c0e896567e"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-4f179fd1-e01a-491d-a6fe-76d2f7a7f42e/ef7edd1215c1dcdc/summary.csv",
+        "sha256": "a27f27057375bf6569ccfe4863d3b86a6a18f1d29e20b6128fb90c395a476990"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-4f179fd1-e01a-491d-a6fe-76d2f7a7f42e/ef7edd1215c1dcdc/transects.geojson",
+        "sha256": "ff2fba94ed3034bc2a35657e0ca82f80a3b22caa535ef82b783f76c732a2358c"
+      }
+    },
+    "sites/reviewed/fji-manuel-50a568cd-86b1-4a90-9723-0d59ccd38f85": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-50a568cd-86b1-4a90-9723-0d59ccd38f85/8d0261f2bb1dcbf9/series.csv",
+        "sha256": "6def90c7778e9e4460e07212ed0927019df3b05d122214a560af13182c43117c"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-50a568cd-86b1-4a90-9723-0d59ccd38f85/8d0261f2bb1dcbf9/summary.csv",
+        "sha256": "479af1e938a025ff2b1dd5dd25f9cd706ac0c7a6273f3adb59ecdefb0b031aee"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-50a568cd-86b1-4a90-9723-0d59ccd38f85/8d0261f2bb1dcbf9/transects.geojson",
+        "sha256": "ff9a7dd52567002ac50d85cd95efb6ba080546a3bc46d721492b105cc6e75cb6"
+      }
+    },
+    "sites/reviewed/fji-manuel-57114f11-33a6-496e-b741-acd2cb545303": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-57114f11-33a6-496e-b741-acd2cb545303/d2d03865ba58b7bd/series.csv",
+        "sha256": "dcdec31f066fcac7ce4767f0f9176d024393b687d4b2ad5cebb1e1845e75e2a2"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-57114f11-33a6-496e-b741-acd2cb545303/d2d03865ba58b7bd/summary.csv",
+        "sha256": "c60396e416e15c98260049e345e4000b72a2dabe00a78db4f79819baeb62baed"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-57114f11-33a6-496e-b741-acd2cb545303/d2d03865ba58b7bd/transects.geojson",
+        "sha256": "30197de4ac1eeb241442661c2a122c50985dc0cd7c17ad57dcc0d5d2a39a9bba"
+      }
+    },
+    "sites/reviewed/fji-manuel-59f1a109-c9dc-4432-9833-78cfb3ab065c": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-59f1a109-c9dc-4432-9833-78cfb3ab065c/5215b02826601bac/series.csv",
+        "sha256": "d8cc71c76176c48e90c48ff982ffd187e6409c8ed3cfcd579d9b263dd6dbce3e"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-59f1a109-c9dc-4432-9833-78cfb3ab065c/5215b02826601bac/summary.csv",
+        "sha256": "f2c835adcd596a4e8cbbf93858537a8f7445123b8f3a19755129f6178d9c00e7"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-59f1a109-c9dc-4432-9833-78cfb3ab065c/5215b02826601bac/transects.geojson",
+        "sha256": "18de5e1b567ccfebd8aede8092d784a5a50f1135fdb1a9b3a689300d3643abc3"
+      }
+    },
+    "sites/reviewed/fji-manuel-5eb757fc-c89f-4194-a5c9-4fede4bb1183": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-5eb757fc-c89f-4194-a5c9-4fede4bb1183/48e6ceab0585e1e9/series.csv",
+        "sha256": "fb64c517af57a494f0408bc64b9f8497c92c1c73d45d610ccdd35e8f4020c821"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-5eb757fc-c89f-4194-a5c9-4fede4bb1183/48e6ceab0585e1e9/summary.csv",
+        "sha256": "1d0a43ac2f970ccd66f4bd89f808c0a184b1acaaae4dbeef273784b029f08d0b"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-5eb757fc-c89f-4194-a5c9-4fede4bb1183/48e6ceab0585e1e9/transects.geojson",
+        "sha256": "11aab134042d3b0ce177cdee3f137b9c349f546dda82b9fed5b346e66cc42dc2"
+      }
+    },
+    "sites/reviewed/fji-manuel-5ecb0e26-429a-4810-ae15-2f86b9407b8e": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-5ecb0e26-429a-4810-ae15-2f86b9407b8e/572b8921ad3d27b3/series.csv",
+        "sha256": "6410ba5f01cdfe07cfb864be05a05888a7dad6fa30cb134c14368e6d0192b824"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-5ecb0e26-429a-4810-ae15-2f86b9407b8e/572b8921ad3d27b3/summary.csv",
+        "sha256": "fde7379d0443065bb2c1e548c24e9d1984dc04d6db0740bfe611163f5a10d871"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-5ecb0e26-429a-4810-ae15-2f86b9407b8e/572b8921ad3d27b3/transects.geojson",
+        "sha256": "ddb87e87e3a537632360e916b8f0c20c2b9aec4b2c54b4cfc3e975d910a26ad3"
+      }
+    },
+    "sites/reviewed/fji-manuel-6117f87d-551c-4c91-b0cf-9730e28ae2da": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6117f87d-551c-4c91-b0cf-9730e28ae2da/78b81f156945abb1/series.csv",
+        "sha256": "92b975c6125541f0630f96f14ad1542b0ca893b136d8c1997fb459c9ca0a9754"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6117f87d-551c-4c91-b0cf-9730e28ae2da/78b81f156945abb1/summary.csv",
+        "sha256": "f92dac3981112aeee20bfa9604c1299a4ddf4d879598683f29f1e10b94bf6e70"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6117f87d-551c-4c91-b0cf-9730e28ae2da/78b81f156945abb1/transects.geojson",
+        "sha256": "6e1ac4ef5e79cbcbf264cf3a1c1501081cfa81e3a2fde99f841820d7ebc0d1f7"
+      }
+    },
+    "sites/reviewed/fji-manuel-626e6a6a-3b13-41e3-bd33-0f041ef1bac8": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-626e6a6a-3b13-41e3-bd33-0f041ef1bac8/2d2bc09b8270f61c/series.csv",
+        "sha256": "b63545fc44b34cdb1a4ee78278f2127987914572d0460c1a953ca3570570b144"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-626e6a6a-3b13-41e3-bd33-0f041ef1bac8/2d2bc09b8270f61c/summary.csv",
+        "sha256": "321916b473f396a577747ce038fd4aab4db13dc8ad976f8834a0564d4387439b"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-626e6a6a-3b13-41e3-bd33-0f041ef1bac8/2d2bc09b8270f61c/transects.geojson",
+        "sha256": "dc43bee1c71ede6de77cd000fc6f72111d8462c4f5bd579a22bda46a657b12e4"
+      }
+    },
+    "sites/reviewed/fji-manuel-63a4b734-0da0-43a9-b62a-26bbdd2c2933": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-63a4b734-0da0-43a9-b62a-26bbdd2c2933/6052073d2733bdbc/series.csv",
+        "sha256": "7b9c6da87d2be471eec3a2c64900c440337376ce24bf16be7fa8e717455488ca"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-63a4b734-0da0-43a9-b62a-26bbdd2c2933/6052073d2733bdbc/summary.csv",
+        "sha256": "633ab810625e5a639e08f49ebf339b09698699fc74ed691e93034f90aafb51b3"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-63a4b734-0da0-43a9-b62a-26bbdd2c2933/6052073d2733bdbc/transects.geojson",
+        "sha256": "469f014e6c86d41e5b78adb58c0786dd392ebb712299703aa680662b4e69ed05"
+      }
+    },
+    "sites/reviewed/fji-manuel-6404b430-c96d-41ed-921e-39917c329ae0": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6404b430-c96d-41ed-921e-39917c329ae0/731f124d89189dae/series.csv",
+        "sha256": "b00567dc1f482b8f56540356acfcac9e340e66a447008007382ec722eb31e93c"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6404b430-c96d-41ed-921e-39917c329ae0/731f124d89189dae/summary.csv",
+        "sha256": "932a6832333a65e6383536648141551541f2e63b0f99794e4e69f6ee9ad93608"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6404b430-c96d-41ed-921e-39917c329ae0/731f124d89189dae/transects.geojson",
+        "sha256": "11de492f589e6785e878ce7807a000d52b1e07943f079447a427459fd89a0f2e"
+      }
+    },
+    "sites/reviewed/fji-manuel-6856ba2a-3ede-4221-930a-4d562aa43d31": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6856ba2a-3ede-4221-930a-4d562aa43d31/a59c60ecbe1feefa/series.csv",
+        "sha256": "4ba8c0618bfb5b0b58ec83476477c5ddb5a79f623b1745be243ff042fadfcc30"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6856ba2a-3ede-4221-930a-4d562aa43d31/a59c60ecbe1feefa/summary.csv",
+        "sha256": "9fbb33d81618d69140338dcef3227a30dc87e97831937a9191a202087c61c535"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6856ba2a-3ede-4221-930a-4d562aa43d31/a59c60ecbe1feefa/transects.geojson",
+        "sha256": "31c76dbb5db5841726c26c87d78ed75bd6bd4d820562967e7400e099b8463d8d"
+      }
+    },
+    "sites/reviewed/fji-manuel-6a875ae5-7373-4bd9-a79d-063bda319dd8": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6a875ae5-7373-4bd9-a79d-063bda319dd8/14c130f683fb38fc/series.csv",
+        "sha256": "56dd217072dc6d8b7a1b7d41627fb2a16dd564dce946cdb9b99bffcb243bb2c9"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6a875ae5-7373-4bd9-a79d-063bda319dd8/14c130f683fb38fc/summary.csv",
+        "sha256": "f8698f7041d475766c1899f32c404d0883b09e50a4510b5e73be0fcc3bd4a3af"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6a875ae5-7373-4bd9-a79d-063bda319dd8/14c130f683fb38fc/transects.geojson",
+        "sha256": "61bbf23e2a7fd9d91f4868a6ca5163aefc2bc81cc2082066ad062842a6d2a323"
+      }
+    },
+    "sites/reviewed/fji-manuel-6ae20057-68a4-438f-9965-54160c6fc6f4": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6ae20057-68a4-438f-9965-54160c6fc6f4/fba320a0d9e16735/series.csv",
+        "sha256": "8de37a42947dd55a23cd5a23e013a3ccabe3e3b8f4b1f78f0a7bff43151ea961"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6ae20057-68a4-438f-9965-54160c6fc6f4/fba320a0d9e16735/summary.csv",
+        "sha256": "5291b9ee27328c3f8002292922cc3d8cb4f9ed69c0ea7bfe241b0723a3580a54"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6ae20057-68a4-438f-9965-54160c6fc6f4/fba320a0d9e16735/transects.geojson",
+        "sha256": "39b172e780d4b5cee025c101415930c489c383bffb2a96176cbbe34952b174a5"
+      }
+    },
+    "sites/reviewed/fji-manuel-6b354df6-c50f-40d2-b30d-43e4178563d2": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6b354df6-c50f-40d2-b30d-43e4178563d2/04aa9350a17f6a9e/series.csv",
+        "sha256": "ea5e0cb45d32a6ce8a74b89b584767c20d641e018e3374936a91fb77289cb9b3"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6b354df6-c50f-40d2-b30d-43e4178563d2/04aa9350a17f6a9e/summary.csv",
+        "sha256": "01adbbbfb805d30008499cba85d2c0e7c78bc6f36ed621cb8e2e12e747ddec44"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6b354df6-c50f-40d2-b30d-43e4178563d2/04aa9350a17f6a9e/transects.geojson",
+        "sha256": "41e6b3a75273e28e49b3c00fb904213214a74eb9dcd050fa6d93d2b19899d03b"
+      }
+    },
+    "sites/reviewed/fji-manuel-6bc4ec2a-e92e-4a41-936a-ac6b4594a3db": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6bc4ec2a-e92e-4a41-936a-ac6b4594a3db/750cbea17e96fcca/series.csv",
+        "sha256": "b14e3774951ca4a844c8263d34056945c98cce2e7460f3aeba0d261ecfae90a9"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6bc4ec2a-e92e-4a41-936a-ac6b4594a3db/750cbea17e96fcca/summary.csv",
+        "sha256": "136cb3214227bf035357c6159e6dbe711d95c81800f27f9e7f4a0f74ef7a8b8b"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6bc4ec2a-e92e-4a41-936a-ac6b4594a3db/750cbea17e96fcca/transects.geojson",
+        "sha256": "d2c00f9d3e56b765480d21658c2e00643cfc7c8e215f72d7dc3e880c3dc9862d"
+      }
+    },
+    "sites/reviewed/fji-manuel-6c12d8f0-58fc-4cb6-a5f3-2aad43c90cdc": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6c12d8f0-58fc-4cb6-a5f3-2aad43c90cdc/e73760c1317a53c4/series.csv",
+        "sha256": "2854c9d1f61ea3e8cdbfed242ff207909ae404230465bdd5cbf3e23b4980652b"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6c12d8f0-58fc-4cb6-a5f3-2aad43c90cdc/e73760c1317a53c4/summary.csv",
+        "sha256": "fbd12882ffafe612624d427d5c785dd56f31d1252222fb3dcf7786874da29033"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6c12d8f0-58fc-4cb6-a5f3-2aad43c90cdc/e73760c1317a53c4/transects.geojson",
+        "sha256": "e6549bac1b623e3378a8caf2e45a6da26ac6f0b596c9a409308859d59c1c8704"
+      }
+    },
+    "sites/reviewed/fji-manuel-6d20adb6-5990-42ae-8bcf-8a9eee4e07fd": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6d20adb6-5990-42ae-8bcf-8a9eee4e07fd/282066e926d4b727/series.csv",
+        "sha256": "76761974eeffcd7f720de00bdad4e5e96ad53dcfa5d8b079035c0d7478e1d64e"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6d20adb6-5990-42ae-8bcf-8a9eee4e07fd/282066e926d4b727/summary.csv",
+        "sha256": "3cdb40e075d4ceb66649c88847b907a80fd7433bbc1ca10f0c84c1f3e436d7c0"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6d20adb6-5990-42ae-8bcf-8a9eee4e07fd/282066e926d4b727/transects.geojson",
+        "sha256": "c9c6164b4cace4d83abff35306318749978d39c5de539fc3163f3855dd44230f"
+      }
+    },
+    "sites/reviewed/fji-manuel-6da498cf-1cdf-4294-b5fa-8a2547a3094f": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6da498cf-1cdf-4294-b5fa-8a2547a3094f/ef9b4f85057debcd/series.csv",
+        "sha256": "16942bf865050db3952f3f770f3c0791611f712feb4eec9761ad8f9d7044faca"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6da498cf-1cdf-4294-b5fa-8a2547a3094f/ef9b4f85057debcd/summary.csv",
+        "sha256": "d730657947f5ff47212f259a5ef2e1dfc01ead90e3b64d4801d5e58c982e5e64"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6da498cf-1cdf-4294-b5fa-8a2547a3094f/ef9b4f85057debcd/transects.geojson",
+        "sha256": "809c1201ae6065032eb518f8fe32d126ddb4e96cfccbd22a9e3f75f50e456c14"
+      }
+    },
+    "sites/reviewed/fji-manuel-6e6ac041-a836-4708-b879-0dd740b98a72": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6e6ac041-a836-4708-b879-0dd740b98a72/5fef91be3557697b/series.csv",
+        "sha256": "4705e6cf5a105e463f5cf3e48666622f27727bb559ed980a6b023a64ed5d806e"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6e6ac041-a836-4708-b879-0dd740b98a72/5fef91be3557697b/summary.csv",
+        "sha256": "e8950bc50d52bf51ded773756a3e3fb6b9588c9eaf5b157dbff321ce9e126cf8"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6e6ac041-a836-4708-b879-0dd740b98a72/5fef91be3557697b/transects.geojson",
+        "sha256": "6c186c2bf88c71ad37b1ff5e6a9ad442939840d2954c430bbd1acc14af57e266"
+      }
+    },
+    "sites/reviewed/fji-manuel-6fbc5b40-0849-4116-96b2-8dba384188c6": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6fbc5b40-0849-4116-96b2-8dba384188c6/3c61a95801688547/series.csv",
+        "sha256": "e768c6e6c04c5ff03b33f769dcbbf1e95d305c9202fbb90685f7267cc5a2b90a"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6fbc5b40-0849-4116-96b2-8dba384188c6/3c61a95801688547/summary.csv",
+        "sha256": "f11c51d8f34d42087f2c3740a4bf4eb9f3009d372ee47a88911e64cd45280638"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-6fbc5b40-0849-4116-96b2-8dba384188c6/3c61a95801688547/transects.geojson",
+        "sha256": "359071ad654e1aa5b9375441655c57ae6096eb61360a2e89dd357223cbeb7658"
+      }
+    },
+    "sites/reviewed/fji-manuel-7013ba41-d3a7-4447-94fd-e046fdcd3517": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7013ba41-d3a7-4447-94fd-e046fdcd3517/cff7f4a7ff121c87/series.csv",
+        "sha256": "9a158de7806821f146f2ef762feba3543e02ed30aaa8eab0ccee968431344aea"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7013ba41-d3a7-4447-94fd-e046fdcd3517/cff7f4a7ff121c87/summary.csv",
+        "sha256": "c5f7e467bba1e4d6113a517613e04b88310d25eb2aae162fcf2296e9d1e1a0ed"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7013ba41-d3a7-4447-94fd-e046fdcd3517/cff7f4a7ff121c87/transects.geojson",
+        "sha256": "555a546d67d33a6053fa156c65a55b5b463b7759864bf28bee644697741831b2"
+      }
+    },
+    "sites/reviewed/fji-manuel-70a5aadf-2fde-417b-b69b-d7abfe40f58d": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-70a5aadf-2fde-417b-b69b-d7abfe40f58d/7ae372c5314f2c3d/series.csv",
+        "sha256": "202743c967a3f73a82ce8e5498cf31175b23b8f4d522f4777df164855db50577"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-70a5aadf-2fde-417b-b69b-d7abfe40f58d/7ae372c5314f2c3d/summary.csv",
+        "sha256": "2706df2b3ef561860d2a9e236cd06548847590451f10b14c2b7cb7347054ac52"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-70a5aadf-2fde-417b-b69b-d7abfe40f58d/7ae372c5314f2c3d/transects.geojson",
+        "sha256": "904cbe4467bb2019ad8a13475b9abe27a3320bb48ab6080eb9e5b330eef70a30"
+      }
+    },
+    "sites/reviewed/fji-manuel-7182fa93-2060-48c5-9c61-7d9237fefb49": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7182fa93-2060-48c5-9c61-7d9237fefb49/3c5f5eda6ba90d14/series.csv",
+        "sha256": "92b8bc9d8b87691d87895649526e8bfd21f05d394da94acb06f0a7b472f01823"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7182fa93-2060-48c5-9c61-7d9237fefb49/3c5f5eda6ba90d14/summary.csv",
+        "sha256": "cb36f4d063da7508770e8d652f077560c1811f47e46e999bd5c1749fa7031193"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7182fa93-2060-48c5-9c61-7d9237fefb49/3c5f5eda6ba90d14/transects.geojson",
+        "sha256": "7e902ef2e3c791274dae8737addabd28a3a1671d8da2482cb2bb4df557637021"
+      }
+    },
+    "sites/reviewed/fji-manuel-726b17a3-1c96-49ce-8765-19ed6f422df2": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-726b17a3-1c96-49ce-8765-19ed6f422df2/9bbc6350c6113471/series.csv",
+        "sha256": "6bd1fa4163a9c998d23bf07e9f75a42abd59d918f5a52e2544acd8a59fdcc939"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-726b17a3-1c96-49ce-8765-19ed6f422df2/9bbc6350c6113471/summary.csv",
+        "sha256": "550c5038d67c8d8f4e3d2241c222593f7ce375700f741bffe02481863165d97a"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-726b17a3-1c96-49ce-8765-19ed6f422df2/9bbc6350c6113471/transects.geojson",
+        "sha256": "8221bd58059e3d564d9c4f6e6781735fb5bb8ba85d2d22065bddd8c7653e2e29"
+      }
+    },
+    "sites/reviewed/fji-manuel-7277fb4c-1d8d-4755-b16e-0cf5d5ef409d": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7277fb4c-1d8d-4755-b16e-0cf5d5ef409d/f9705906c363cdee/series.csv",
+        "sha256": "5951f5f3561caa2f933a5d85fe039b7bd1d577d8e7ab32d4ea1c3d939ec736a5"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7277fb4c-1d8d-4755-b16e-0cf5d5ef409d/f9705906c363cdee/summary.csv",
+        "sha256": "e9a3cfba2454adc13c3be6156e3454c38d12bbb3ab06c63e92bfbb634adc586d"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7277fb4c-1d8d-4755-b16e-0cf5d5ef409d/f9705906c363cdee/transects.geojson",
+        "sha256": "0e1656855b3fe02489b2426b3431345b02f9245fe387bc9af63097c41f21f296"
+      }
+    },
+    "sites/reviewed/fji-manuel-728c9a34-395a-4cd5-8c28-db463207d3b7": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-728c9a34-395a-4cd5-8c28-db463207d3b7/39dc203675a26166/series.csv",
+        "sha256": "3f5d0c2016f9516f253903c376a0115b7ba254cacfd132012eb7a0367b8be7fd"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-728c9a34-395a-4cd5-8c28-db463207d3b7/39dc203675a26166/summary.csv",
+        "sha256": "cda3d121b4aca068de62a65719c96ce1203b11da9543c140edb9afff8a5ff5cf"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-728c9a34-395a-4cd5-8c28-db463207d3b7/39dc203675a26166/transects.geojson",
+        "sha256": "81359943a1555a319920d5378072121eaf10959ec28ca1c850ced9e81134becf"
+      }
+    },
+    "sites/reviewed/fji-manuel-738a9a28-9955-42f3-a6ff-ec50795d9cd1": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-738a9a28-9955-42f3-a6ff-ec50795d9cd1/6df246ed59da09e5/series.csv",
+        "sha256": "cc939a54fe8b87ea461314e8cfef2c8b1765ce90f7c17731b1c589077b1410af"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-738a9a28-9955-42f3-a6ff-ec50795d9cd1/6df246ed59da09e5/summary.csv",
+        "sha256": "345f1b138bd81daf9fbff77fb9176dfb17012eb57e78e3682f5d42cc40e08fb4"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-738a9a28-9955-42f3-a6ff-ec50795d9cd1/6df246ed59da09e5/transects.geojson",
+        "sha256": "5e92af72021cf0008d131f4e3495b3ba2e1890aa5344a24a7217c78fa6cf47ed"
+      }
+    },
+    "sites/reviewed/fji-manuel-7482a894-3f6f-476e-bc03-ec645725b50f": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7482a894-3f6f-476e-bc03-ec645725b50f/a790c90550cadae3/series.csv",
+        "sha256": "35a0482b194d3a7a08f43e9d413aad51b215c6debd7c471129ee64fd1a9494a6"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7482a894-3f6f-476e-bc03-ec645725b50f/a790c90550cadae3/summary.csv",
+        "sha256": "1582828b8d8c4bef40da850ffbdb342f938b5d166005ec52786ab4574bc5b946"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7482a894-3f6f-476e-bc03-ec645725b50f/a790c90550cadae3/transects.geojson",
+        "sha256": "66560d440006ddbdecc9808c1a411fce1d7496cd88682734215f193b4d75ddef"
+      }
+    },
+    "sites/reviewed/fji-manuel-758bc9d4-241b-4790-8a7d-9c6f557de593": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-758bc9d4-241b-4790-8a7d-9c6f557de593/5f5a2bbe3982046b/series.csv",
+        "sha256": "b0076e6955722588d0008f3358b908eafb075b55238c1ac04d79fd79333bae0f"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-758bc9d4-241b-4790-8a7d-9c6f557de593/5f5a2bbe3982046b/summary.csv",
+        "sha256": "7b158fea7e535bace5ad86f38ea9490a830a402c15a3ed0b8edd7ffa6239ee9e"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-758bc9d4-241b-4790-8a7d-9c6f557de593/5f5a2bbe3982046b/transects.geojson",
+        "sha256": "baecc68214dbc1446035e43aacaf5eb9c21f2d64bcd21cdb3738cf785bab7eda"
+      }
+    },
+    "sites/reviewed/fji-manuel-766e2372-ee32-44ba-94d8-97f797e1b8cf": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-766e2372-ee32-44ba-94d8-97f797e1b8cf/ce0b30d0e0ea3771/series.csv",
+        "sha256": "40755799e53b9f7ad7ac30bfe4ce625803dea456d056cae037224db3b8dc67a4"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-766e2372-ee32-44ba-94d8-97f797e1b8cf/ce0b30d0e0ea3771/summary.csv",
+        "sha256": "f11285ad288fb018ccc52d31f28d966ec6adf8c957c0f58e6d62a31d1c6d41fd"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-766e2372-ee32-44ba-94d8-97f797e1b8cf/ce0b30d0e0ea3771/transects.geojson",
+        "sha256": "a6d500735e26fd75d992d05ed3367942f73cccc0b4e73ebb65458350b6b6c637"
+      }
+    },
+    "sites/reviewed/fji-manuel-77ccb16c-5524-4768-a113-638af4ecfdab": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-77ccb16c-5524-4768-a113-638af4ecfdab/002fedc64edc2a8c/series.csv",
+        "sha256": "cef962e5d3baa76af5f037b5f37ec913f4a9ef53c7a27aebbfb80b4a608936cb"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-77ccb16c-5524-4768-a113-638af4ecfdab/002fedc64edc2a8c/summary.csv",
+        "sha256": "d94858b434b8c4e0fc3b537fb0fd20b058d8e2c34bfb1f3a7967acec16b3d875"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-77ccb16c-5524-4768-a113-638af4ecfdab/002fedc64edc2a8c/transects.geojson",
+        "sha256": "f7c7e1d6a31c0fb97b5686828398d77c52997cc7c81d8ad4847c9d9a74e784f7"
+      }
+    },
+    "sites/reviewed/fji-manuel-7808b090-9853-4e10-905f-c8f4190941d5": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7808b090-9853-4e10-905f-c8f4190941d5/48a155188abd6cfd/series.csv",
+        "sha256": "2da9912102af4cbeb90d33b2162044cea8e388057616f59b7c2aa5e2fe7d1384"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7808b090-9853-4e10-905f-c8f4190941d5/48a155188abd6cfd/summary.csv",
+        "sha256": "f67780346d4ac4e3916b5f378b7b9aa36eea4ad131aed53c2bf48ffa09bf14f2"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7808b090-9853-4e10-905f-c8f4190941d5/48a155188abd6cfd/transects.geojson",
+        "sha256": "b5c079f9fa48c32fb21b55e3c2a9778ce5d8ba20821a1219089ef25b840f4eb8"
+      }
+    },
+    "sites/reviewed/fji-manuel-78ebff8e-c35b-470b-89ba-d313fc95af17": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-78ebff8e-c35b-470b-89ba-d313fc95af17/a9d4eb3f435e4890/series.csv",
+        "sha256": "9d819b33357f7b3f4798c844352c96be649767dfde44ff442e823dd782402a56"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-78ebff8e-c35b-470b-89ba-d313fc95af17/a9d4eb3f435e4890/summary.csv",
+        "sha256": "612ee6fab014d08224b68fe37da579c36c0cbdfa29c22d9d8eb249c747826053"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-78ebff8e-c35b-470b-89ba-d313fc95af17/a9d4eb3f435e4890/transects.geojson",
+        "sha256": "d1c425f84ac9d85782dbfb1008ba8bc6bb6ec181548bf4c86f65f4f17369acfa"
+      }
+    },
+    "sites/reviewed/fji-manuel-79d52d69-9fe1-4318-955f-374adf7e6a0a": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-79d52d69-9fe1-4318-955f-374adf7e6a0a/6cb4e2b2514e52e2/series.csv",
+        "sha256": "29b18c42f96c4e907325cebeb98becdcfdd95d5484ca2cf5c20105df8950666f"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-79d52d69-9fe1-4318-955f-374adf7e6a0a/6cb4e2b2514e52e2/summary.csv",
+        "sha256": "d347aabc78fe174830678580c8f5dd39514384aaa1f3fc1830826d5dfe99893a"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-79d52d69-9fe1-4318-955f-374adf7e6a0a/6cb4e2b2514e52e2/transects.geojson",
+        "sha256": "f1a801b035c915560b559864d0a0084e9465a2ce02bf620e8960a7546876a1f9"
+      }
+    },
+    "sites/reviewed/fji-manuel-7a8fdc00-0159-4e96-8265-f87f745c0d6e": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7a8fdc00-0159-4e96-8265-f87f745c0d6e/5485c3828bb76e8d/series.csv",
+        "sha256": "d5df5cc267fb22f79e6ef4a2120c0473a925db72d6e88321958c3a772c047dbf"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7a8fdc00-0159-4e96-8265-f87f745c0d6e/5485c3828bb76e8d/summary.csv",
+        "sha256": "99981fff5a1545c7e964ae46e4a9f6bf10397c0ddc9d868501b185824e95068a"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7a8fdc00-0159-4e96-8265-f87f745c0d6e/5485c3828bb76e8d/transects.geojson",
+        "sha256": "5a2947391a76e63acc9d2d61903f9ff1c95eddceb81748e3a898d2cd0ae81da1"
+      }
+    },
+    "sites/reviewed/fji-manuel-7c483e76-bf03-40c2-be03-45ad7a14dc5d": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7c483e76-bf03-40c2-be03-45ad7a14dc5d/fd8315fbca14b5f1/series.csv",
+        "sha256": "a60b1cc29e6d41fc5c319083765797411d1a9a66415d27dbc7605babc50a97ea"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7c483e76-bf03-40c2-be03-45ad7a14dc5d/fd8315fbca14b5f1/summary.csv",
+        "sha256": "181f476b48b55ee167a95d99635353fcb1a43a3657e56fcca397535767cc72aa"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7c483e76-bf03-40c2-be03-45ad7a14dc5d/fd8315fbca14b5f1/transects.geojson",
+        "sha256": "6dc020827c25c57de32a0826a89b316968ad6401e30d469a639501f08d6e4bd3"
+      }
+    },
+    "sites/reviewed/fji-manuel-7ccf0019-f610-4d13-b788-98ecb698e8d3": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7ccf0019-f610-4d13-b788-98ecb698e8d3/23b072df9bd0331b/series.csv",
+        "sha256": "e8b55e8e802b7b422146d8e7ed13c9bfc5ebac944127bd3d0a8ffd1a288bad3e"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7ccf0019-f610-4d13-b788-98ecb698e8d3/23b072df9bd0331b/summary.csv",
+        "sha256": "d468e87d57fce8e768207583012bd929f3786e457309727f41439e82b6fcf255"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7ccf0019-f610-4d13-b788-98ecb698e8d3/23b072df9bd0331b/transects.geojson",
+        "sha256": "5b28458503e6d499e2e5d749ca46f219fa13605d5094fdecb85c26a70c6f6431"
+      }
+    },
+    "sites/reviewed/fji-manuel-7d1e0e7b-2330-400b-8fe4-bdf1c6e7c671": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7d1e0e7b-2330-400b-8fe4-bdf1c6e7c671/8219b5f926cbe2a2/series.csv",
+        "sha256": "db7e30056aff2cacfcec77fa4d03acbbe5baacf0f266287bc36deef0bd7cb66f"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7d1e0e7b-2330-400b-8fe4-bdf1c6e7c671/8219b5f926cbe2a2/summary.csv",
+        "sha256": "57ab909e9975b68c325c90198ca12028d18d18636e7a26ca7b5a162a0829d780"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7d1e0e7b-2330-400b-8fe4-bdf1c6e7c671/8219b5f926cbe2a2/transects.geojson",
+        "sha256": "4c0f06c09755e408c19e05ce100c649ce3c49bd2c6391b3231473d90d39e109a"
+      }
+    },
+    "sites/reviewed/fji-manuel-7d4c5ad0-ca31-48d1-ac95-74f48e74b3d4": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7d4c5ad0-ca31-48d1-ac95-74f48e74b3d4/c2034e9c123509ea/series.csv",
+        "sha256": "cc709bfac3d42a0a0603d5c0f05524d3c5dce47b4e754599957b27c7042638ed"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7d4c5ad0-ca31-48d1-ac95-74f48e74b3d4/c2034e9c123509ea/summary.csv",
+        "sha256": "e804e71e7f5de3e04867a8632ed302b2b6bdbe481cbfe6dd8cd2bf43c271b85b"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7d4c5ad0-ca31-48d1-ac95-74f48e74b3d4/c2034e9c123509ea/transects.geojson",
+        "sha256": "f6f536d4f55dc5ad050ce5127c29f8cbf231c0114385218cb7e4ca0995e529ee"
+      }
+    },
+    "sites/reviewed/fji-manuel-7e43da1c-202d-4b01-8b3e-34ba9877b779": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7e43da1c-202d-4b01-8b3e-34ba9877b779/43bd84514c6a5c91/series.csv",
+        "sha256": "af41e09139c30bb9d61870ab6904553b38995fc569ef8dbc8325ac1b042837de"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7e43da1c-202d-4b01-8b3e-34ba9877b779/43bd84514c6a5c91/summary.csv",
+        "sha256": "d08f7d623db27f243482e7215adb28046161a1241bd24b0d604cf262fb24b188"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7e43da1c-202d-4b01-8b3e-34ba9877b779/43bd84514c6a5c91/transects.geojson",
+        "sha256": "cedd067920a4c46ea3a4819e2976c1a7dc4bd5da338d5d57111874ed2088a07c"
+      }
+    },
+    "sites/reviewed/fji-manuel-7f8684c3-08e7-403e-8476-db400835282f": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7f8684c3-08e7-403e-8476-db400835282f/8f2865925306b1ee/series.csv",
+        "sha256": "2978babf04a7719fd805ac78ee704046e8a090f5a7844b5faee4dcee8c7e21ab"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7f8684c3-08e7-403e-8476-db400835282f/8f2865925306b1ee/summary.csv",
+        "sha256": "b0e2ddedeb343bfd9fbb31d98520053745bee590c11e9b867e78fdcb4db862d8"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-7f8684c3-08e7-403e-8476-db400835282f/8f2865925306b1ee/transects.geojson",
+        "sha256": "cafaa82552aa4ccdecf0d0bc78349d05e9eedfb34a50efd532b8d289f4c727d6"
+      }
+    },
+    "sites/reviewed/fji-manuel-80469e5b-1dbc-4d00-9b91-88d04d3ba8ef": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-80469e5b-1dbc-4d00-9b91-88d04d3ba8ef/5c0914bbb38397a4/series.csv",
+        "sha256": "827f73245a7bf4d761123277d8935977fedb8cf9145d17f3ef96db4edccf9b3e"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-80469e5b-1dbc-4d00-9b91-88d04d3ba8ef/5c0914bbb38397a4/summary.csv",
+        "sha256": "e47c0c750df0a9db50a0d320b19df8dc3ccb033bda348011e21463ed77d432b9"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-80469e5b-1dbc-4d00-9b91-88d04d3ba8ef/5c0914bbb38397a4/transects.geojson",
+        "sha256": "808467cc3f0807d98ed50739b5e2732c9a993834400ddccd5c8e453fcb072433"
+      }
+    },
+    "sites/reviewed/fji-manuel-80e7a0c1-16dc-4584-8837-f3a1474c7e8a": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-80e7a0c1-16dc-4584-8837-f3a1474c7e8a/c45a8e28f03413ce/series.csv",
+        "sha256": "73ad8d0450850082ca5034b95378497aa6cd71b36d34f91bb033b45221a2f1e2"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-80e7a0c1-16dc-4584-8837-f3a1474c7e8a/c45a8e28f03413ce/summary.csv",
+        "sha256": "596dae18261ce7d25d61a4b6d1417af8208b561bc3b6b930c87aa7af809ff03b"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-80e7a0c1-16dc-4584-8837-f3a1474c7e8a/c45a8e28f03413ce/transects.geojson",
+        "sha256": "8a8f771b8670a0467738fbd7088b0359d3bf5d92a5957a7193ba96a4ebcbbd24"
+      }
+    },
+    "sites/reviewed/fji-manuel-85a8777f-37fa-4b8d-8f35-154573ae5bc5": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-85a8777f-37fa-4b8d-8f35-154573ae5bc5/0ced290ce92bb6a5/series.csv",
+        "sha256": "ce5243027f700bcdee1413abcc5cd0f1fe3e5febf62dd2f131e1631ba4c91e35"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-85a8777f-37fa-4b8d-8f35-154573ae5bc5/0ced290ce92bb6a5/summary.csv",
+        "sha256": "2ff59929e942b360bfab41ed9befd55d2e270ae80b1720022569ef6aad6b2d3e"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-85a8777f-37fa-4b8d-8f35-154573ae5bc5/0ced290ce92bb6a5/transects.geojson",
+        "sha256": "c3ea3a59748387ee6a838eb645bf5e6d97676dcab69272a1714e94f0f3724ea0"
+      }
+    },
+    "sites/reviewed/fji-manuel-8746c8b2-4e46-48c4-94b5-6e283a4a0875": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-8746c8b2-4e46-48c4-94b5-6e283a4a0875/a1a1e5c2edaba8fe/series.csv",
+        "sha256": "e93a97d9964ea9b66b6687d20a4e2516202fb830fded2fa0689bdfdc8dd4d73a"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-8746c8b2-4e46-48c4-94b5-6e283a4a0875/a1a1e5c2edaba8fe/summary.csv",
+        "sha256": "9bb7104bac76c483a97415e4b991fb15d9e88937e7291535061f1c32ec23d328"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-8746c8b2-4e46-48c4-94b5-6e283a4a0875/a1a1e5c2edaba8fe/transects.geojson",
+        "sha256": "879e28278c88b9104d3e71b18eece42281e14a3ab87c4ca5bc8dde8d875a26b5"
+      }
+    },
+    "sites/reviewed/fji-manuel-87bb6c36-96a6-4168-87f9-cb6444d43863": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-87bb6c36-96a6-4168-87f9-cb6444d43863/1dbfc5b1c6f859c6/series.csv",
+        "sha256": "9caee2e4db6d599285b33c076bf0d3c8ea2eab2a108d6c51bfbfe978ec8809b1"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-87bb6c36-96a6-4168-87f9-cb6444d43863/1dbfc5b1c6f859c6/summary.csv",
+        "sha256": "51f82bf8f8a58c81e82c496fd8cab78aeea524689738cc54ef63347531e59217"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-87bb6c36-96a6-4168-87f9-cb6444d43863/1dbfc5b1c6f859c6/transects.geojson",
+        "sha256": "cd451ae1bbc0d0d7f520045eac36c9c5f26d4981c173b8b8103cc4394ccd3854"
+      }
+    },
+    "sites/reviewed/fji-manuel-8a6054f9-bddf-4b45-8158-44d3f93540c0": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-8a6054f9-bddf-4b45-8158-44d3f93540c0/db68c6418d66c4a7/series.csv",
+        "sha256": "b38984dda7e4cf8d581dfca4c25b5ba24dd78de9fa0dfdc8ac8a6b25aff4f1e4"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-8a6054f9-bddf-4b45-8158-44d3f93540c0/db68c6418d66c4a7/summary.csv",
+        "sha256": "53df472bd9c41548080c8085418cd023bd39acb89a9f6b17c208d8f49c758746"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-8a6054f9-bddf-4b45-8158-44d3f93540c0/db68c6418d66c4a7/transects.geojson",
+        "sha256": "1332c9471784e75f2143b457d881cf9b21edf020edd9cf77767094d5d8da036e"
+      }
+    },
+    "sites/reviewed/fji-manuel-8a715b24-bc99-4675-883a-69f6628304f6": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-8a715b24-bc99-4675-883a-69f6628304f6/9ea6213081b377d3/series.csv",
+        "sha256": "5263487033fe4f67f033772be5ef1735dab5328308830a1838c71d1145c0ca43"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-8a715b24-bc99-4675-883a-69f6628304f6/9ea6213081b377d3/summary.csv",
+        "sha256": "018844a6eb2efafddeb0d0690bee32170a96c0aa253b892d8b3642bb6d0c24d1"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-8a715b24-bc99-4675-883a-69f6628304f6/9ea6213081b377d3/transects.geojson",
+        "sha256": "5f8d32879542239679f41e3e8910b161c8a0c85533a8655f7d8ad24032c54b3d"
+      }
+    },
+    "sites/reviewed/fji-manuel-8b9bf5ac-877e-4bf5-91a8-5aa80994fcd7": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-8b9bf5ac-877e-4bf5-91a8-5aa80994fcd7/d9943fd0b6efbe6c/series.csv",
+        "sha256": "6d681377baf11cc4312172380dc265c96436d320bc53bcab84c7cba6da3f2e94"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-8b9bf5ac-877e-4bf5-91a8-5aa80994fcd7/d9943fd0b6efbe6c/summary.csv",
+        "sha256": "47a14b642413535d7ff8ef5a6c9d443b7a2e76a89e9038a152784ca55dee19d1"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-8b9bf5ac-877e-4bf5-91a8-5aa80994fcd7/d9943fd0b6efbe6c/transects.geojson",
+        "sha256": "6eedc2ce8b289e7f64a16580b9ba2d150c61ea2d0309af81978dd1f3f167ad92"
+      }
+    },
+    "sites/reviewed/fji-manuel-91216b56-d68a-4dd4-af7e-180378dba0db": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-91216b56-d68a-4dd4-af7e-180378dba0db/6e4d9e0c16d2c777/series.csv",
+        "sha256": "724b1a6b27e5447fd4fa1223ee3b57fe3ec745c590accd1e6b360b26e841297f"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-91216b56-d68a-4dd4-af7e-180378dba0db/6e4d9e0c16d2c777/summary.csv",
+        "sha256": "28b11bb7177d36ac00abed8f866e6ff681ea9b8dafa8a38007f9051295b2a64e"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-91216b56-d68a-4dd4-af7e-180378dba0db/6e4d9e0c16d2c777/transects.geojson",
+        "sha256": "2a2f37ab093a221912589aa80528c09c7c66ae0ab86391c67484004a835fee87"
+      }
+    },
+    "sites/reviewed/fji-manuel-917204f8-5605-498e-a295-95912085305b": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-917204f8-5605-498e-a295-95912085305b/e8bdb2d8c933b997/series.csv",
+        "sha256": "9b862ac90da0eac32b2103da9e23f7c44918121c3a5f0d702ac63cdc830a2551"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-917204f8-5605-498e-a295-95912085305b/e8bdb2d8c933b997/summary.csv",
+        "sha256": "ef5b5e58e479a3d8aec6b660c9c143f00fd52e122b7a63d7b9fc68989dbfc301"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-917204f8-5605-498e-a295-95912085305b/e8bdb2d8c933b997/transects.geojson",
+        "sha256": "93da167a14ceaed33b79fb32233a68bc3b519be7ad3efaa720cb6eb2dee2dafa"
+      }
+    },
+    "sites/reviewed/fji-manuel-91b44c1e-3826-407a-a3ce-22c9a0748a65": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-91b44c1e-3826-407a-a3ce-22c9a0748a65/50b1f4cfb780123f/series.csv",
+        "sha256": "588eeb937285f0c0c1debd2247e08cf0ec32145a703e3c8e86f9e7943dfca116"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-91b44c1e-3826-407a-a3ce-22c9a0748a65/50b1f4cfb780123f/summary.csv",
+        "sha256": "ef7a8ac9655239452f6a76e8a5308e4080df22e0abb52f175f49409a2545f873"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-91b44c1e-3826-407a-a3ce-22c9a0748a65/50b1f4cfb780123f/transects.geojson",
+        "sha256": "0d922bf8b419e06a5f68ed9d72604f3fd1355fef72dc8b33792cc298f5ed634d"
+      }
+    },
+    "sites/reviewed/fji-manuel-926c96c2-a40a-4306-b75c-6c0b8b656807": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-926c96c2-a40a-4306-b75c-6c0b8b656807/1d0eae246180ac2f/series.csv",
+        "sha256": "0523f0e4eda43677007f762c97c86c6ec040c77bd73efaf7cf8d45cb8195497b"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-926c96c2-a40a-4306-b75c-6c0b8b656807/1d0eae246180ac2f/summary.csv",
+        "sha256": "95fcf3612baa9e9c4d06301d8cff15f9b56decf09c642ce5f302c67c1f16d477"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-926c96c2-a40a-4306-b75c-6c0b8b656807/1d0eae246180ac2f/transects.geojson",
+        "sha256": "ef16393bf9b9d05dd526088147cd485e592fd957dc002dcdee05c3f349f25703"
+      }
+    },
+    "sites/reviewed/fji-manuel-927735f2-a19e-4819-822e-7196cbefa795": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-927735f2-a19e-4819-822e-7196cbefa795/94219afb9fc282fa/series.csv",
+        "sha256": "e7899830d8661c48d37f7fd7728b7544945a3611a36f551647f4a6368b68721e"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-927735f2-a19e-4819-822e-7196cbefa795/94219afb9fc282fa/summary.csv",
+        "sha256": "32ee96274e97a6371b0995662f184f92a5ac092c9afe266facc1f9ba71286749"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-927735f2-a19e-4819-822e-7196cbefa795/94219afb9fc282fa/transects.geojson",
+        "sha256": "b85c804e1222b8115d88a14b4c98ea7059091665a1e4bc90684905081610d679"
+      }
+    },
+    "sites/reviewed/fji-manuel-93232198-4e1e-4f87-bd26-f80661983d2a": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-93232198-4e1e-4f87-bd26-f80661983d2a/a1efb2437c979262/series.csv",
+        "sha256": "dd39f4330520d97f0f0f0cc1240856b06281edfe2c13fa5da9bcaa6bc35eeaee"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-93232198-4e1e-4f87-bd26-f80661983d2a/a1efb2437c979262/summary.csv",
+        "sha256": "93b68bd9c17d00948e69ca710ef46b8570fbe23b63d142bb72a9d8a422529946"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-93232198-4e1e-4f87-bd26-f80661983d2a/a1efb2437c979262/transects.geojson",
+        "sha256": "ba2db283082a6dba761efedbf3264fc6e509f6af378f5a97f1293ab63df07d95"
+      }
+    },
+    "sites/reviewed/fji-manuel-955a48d0-a812-423e-bb92-dfb6ff3dc985": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-955a48d0-a812-423e-bb92-dfb6ff3dc985/4c01653f496db0cf/series.csv",
+        "sha256": "671d901625335777358d8c123a9ef65b9072b266865ff4fef2aa18307117cea1"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-955a48d0-a812-423e-bb92-dfb6ff3dc985/4c01653f496db0cf/summary.csv",
+        "sha256": "d19e63186ed3aa6d568c56abce88f5f3218b689316185e769e2e00622e2e2106"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-955a48d0-a812-423e-bb92-dfb6ff3dc985/4c01653f496db0cf/transects.geojson",
+        "sha256": "b4685072626e9f27d34e5f72e26d6fc82c8442b323b1498a4b3702f9482baded"
+      }
+    },
+    "sites/reviewed/fji-manuel-96bfe2ba-6050-4e84-9273-314c0ec4023e": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-96bfe2ba-6050-4e84-9273-314c0ec4023e/7d60ffdb992ac943/series.csv",
+        "sha256": "e81dea82c5998b5daa0a51f013da68916d12f95b15299ccbcedb528c842e9a3d"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-96bfe2ba-6050-4e84-9273-314c0ec4023e/7d60ffdb992ac943/summary.csv",
+        "sha256": "bb29b65c93d5e93d14722baea2b28a5743c86d110601041900369b3b807094d3"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-96bfe2ba-6050-4e84-9273-314c0ec4023e/7d60ffdb992ac943/transects.geojson",
+        "sha256": "c2e7a0593329111a0ce7a5a2917180e57668208912b07d91171c7e197ff5bcf5"
+      }
+    },
+    "sites/reviewed/fji-manuel-983a28f0-7fd3-4fde-89e8-8d3f8091b172": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-983a28f0-7fd3-4fde-89e8-8d3f8091b172/41fb7bbb2c452963/series.csv",
+        "sha256": "2ec75df013b39e6192d635691729667d76328ac90e01ab7f50e244529e14c9fe"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-983a28f0-7fd3-4fde-89e8-8d3f8091b172/41fb7bbb2c452963/summary.csv",
+        "sha256": "a49068923e617dd56d92ad3f1e86fa9ee2e96ba8bcd902a65c80c36f7ad5cb6f"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-983a28f0-7fd3-4fde-89e8-8d3f8091b172/41fb7bbb2c452963/transects.geojson",
+        "sha256": "851b583c108ef1c84da5b676b56de4c5e5395503ae9572fcda3000f6a6679fcd"
+      }
+    },
+    "sites/reviewed/fji-manuel-98e77a8c-aabb-46b7-9ddf-cdaafcd5e31d": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-98e77a8c-aabb-46b7-9ddf-cdaafcd5e31d/bf7ad9b232759b89/series.csv",
+        "sha256": "d880b3ccaf204c6ab5e135e3155878ba3a7cec754aef75a26de0aff21ae6f48c"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-98e77a8c-aabb-46b7-9ddf-cdaafcd5e31d/bf7ad9b232759b89/summary.csv",
+        "sha256": "1aa257a38947610621dbda9932d377811a4568163ef948e83b0d699b9b749525"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-98e77a8c-aabb-46b7-9ddf-cdaafcd5e31d/bf7ad9b232759b89/transects.geojson",
+        "sha256": "644c5d7af706018cf783d741259b13c39f705606147939b3ffd00c65164f5a8f"
+      }
+    },
+    "sites/reviewed/fji-manuel-9bb4c43d-398f-4dd6-a9a3-33f1631fb2b9": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-9bb4c43d-398f-4dd6-a9a3-33f1631fb2b9/53d03d78f5a1123e/series.csv",
+        "sha256": "9f338929fe3a41da08d3197faf140ac446ccfd35c69f257156df1012215247ac"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-9bb4c43d-398f-4dd6-a9a3-33f1631fb2b9/53d03d78f5a1123e/summary.csv",
+        "sha256": "618291f54680a89c4998bc687f309088690123a6712c734093a1a95d0d2049c5"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-9bb4c43d-398f-4dd6-a9a3-33f1631fb2b9/53d03d78f5a1123e/transects.geojson",
+        "sha256": "946ffd1550c38b21ec6d6e0b0953da687e8caa2f00e49389b13a00f35483ffd6"
+      }
+    },
+    "sites/reviewed/fji-manuel-9e1f77a3-af49-4c51-b208-54df6eb95986": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-9e1f77a3-af49-4c51-b208-54df6eb95986/54d8f97ed7ac16a6/series.csv",
+        "sha256": "2c20d5d6ca467719b9a4531732685b51ff7fef5d2689a2d1c354afa640b1c6a9"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-9e1f77a3-af49-4c51-b208-54df6eb95986/54d8f97ed7ac16a6/summary.csv",
+        "sha256": "c4338d01a558b8cab6f6ba26f33e369597d541f292145acc616c7299b197db0a"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-9e1f77a3-af49-4c51-b208-54df6eb95986/54d8f97ed7ac16a6/transects.geojson",
+        "sha256": "2b16a7820b77ebb703431a59623cdd053106919480e9d08f3a6eb7df7604cef0"
+      }
+    },
+    "sites/reviewed/fji-manuel-9f6d0f0f-15fc-449c-b885-3a41f963f868": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-9f6d0f0f-15fc-449c-b885-3a41f963f868/18a4db8c04bfd3fe/series.csv",
+        "sha256": "75e643481af23d2f90ab2bb7da92ab762357f4f525088244a2c93f4a8de7fbfc"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-9f6d0f0f-15fc-449c-b885-3a41f963f868/18a4db8c04bfd3fe/summary.csv",
+        "sha256": "93270ba49a613a529b69fe9bb7f78bcceba347cfc0c428bd8999d2501cca2f00"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-9f6d0f0f-15fc-449c-b885-3a41f963f868/18a4db8c04bfd3fe/transects.geojson",
+        "sha256": "937d199356f529d822352b9b469085144afc3294e790314dc97f07a31c632381"
+      }
+    },
+    "sites/reviewed/fji-manuel-a22552f9-e2dc-4583-8cc2-bed8205b946a": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-a22552f9-e2dc-4583-8cc2-bed8205b946a/8a81b4f3906cba24/series.csv",
+        "sha256": "ad93922a65dd32076bfedf74aa011dc9d5820761dba5bdc3d51e8eef89a31c2e"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-a22552f9-e2dc-4583-8cc2-bed8205b946a/8a81b4f3906cba24/summary.csv",
+        "sha256": "a46585ad3b54b70ef1de456f91e3ae38e95f80d30f6876f0791e503e0c5a3d79"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-a22552f9-e2dc-4583-8cc2-bed8205b946a/8a81b4f3906cba24/transects.geojson",
+        "sha256": "0f4d56cc0abd49ccf9a776c21dab837d01db69be4dfb539d9e7bb35737cf077c"
+      }
+    },
+    "sites/reviewed/fji-manuel-a5a0bce8-76f8-4075-a1b3-d67ea0c583c5": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-a5a0bce8-76f8-4075-a1b3-d67ea0c583c5/e54dfc2fbe07853f/series.csv",
+        "sha256": "0c88f013b4782f7df432fbfcf7965de98c7a3457f475f016b0d706dd5f0722cf"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-a5a0bce8-76f8-4075-a1b3-d67ea0c583c5/e54dfc2fbe07853f/summary.csv",
+        "sha256": "c8e69a2a2f16d6296bd5549571993326e3bce6eb14d99db536f44502a13392a9"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-a5a0bce8-76f8-4075-a1b3-d67ea0c583c5/e54dfc2fbe07853f/transects.geojson",
+        "sha256": "a4c6437ffabc2719baa4c0bb318e9770f8d8020a70377f4bf60d3eebb81528ed"
+      }
+    },
+    "sites/reviewed/fji-manuel-a83f97b0-1871-4450-838b-2d8868ce8db4": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-a83f97b0-1871-4450-838b-2d8868ce8db4/9eb46c8f64efe9fc/series.csv",
+        "sha256": "6f1e8251f318f79fde2ad46cbed5a5fb73cab05dd4a1b19d69e3c3055f46ead4"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-a83f97b0-1871-4450-838b-2d8868ce8db4/9eb46c8f64efe9fc/summary.csv",
+        "sha256": "74e76fe07d96e8ae1f9965503e3e9110023eadc2384681827d5a7c0be8694c7e"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-a83f97b0-1871-4450-838b-2d8868ce8db4/9eb46c8f64efe9fc/transects.geojson",
+        "sha256": "109ead6c0622edfc2733c48577d00d69f9ded1ebd5d88d2a4a06fd02326813fd"
+      }
+    },
+    "sites/reviewed/fji-manuel-a9769790-00d2-4784-abd6-1bae3124eec8": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-a9769790-00d2-4784-abd6-1bae3124eec8/b142bca1c2558e86/series.csv",
+        "sha256": "9c2de6836db27d314cd3d9949592ad514a71018f57539b96f599687c81bb78e6"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-a9769790-00d2-4784-abd6-1bae3124eec8/b142bca1c2558e86/summary.csv",
+        "sha256": "b70df73bc031ee02c76ac39763b6fa53d311bd052c13e8e2ea2b42387ad8a48e"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-a9769790-00d2-4784-abd6-1bae3124eec8/b142bca1c2558e86/transects.geojson",
+        "sha256": "cf0572b66e92a455e617f4b065f50b6fcfd97ece4ddf102b6796078305da3922"
+      }
+    },
+    "sites/reviewed/fji-manuel-aa273d2c-36cb-4e0e-9a00-a3d6b3a5daa3": {
+      "series.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-aa273d2c-36cb-4e0e-9a00-a3d6b3a5daa3/d9b674bb20892860/series.csv",
+        "sha256": "b76d7bc71d18528ad98ab44e17b1df98061729a9485618b458164eb6f084c7f1"
+      },
+      "summary.csv": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-aa273d2c-36cb-4e0e-9a00-a3d6b3a5daa3/d9b674bb20892860/summary.csv",
+        "sha256": "d1e2eec7965f1c2f0f036a0827814f3f3ab4ab7c97ddbd606b6192ec070f86b7"
+      },
+      "transects.geojson": {
+        "url": "https://fiji.tavenel.tech/data/fiji/fes2022-results/reviewed/fji-manuel-aa273d2c-36cb-4e0e-9a00-a3d6b3a5daa3/d9b674bb20892860/transects.geojson",
+        "sha256": "eb71210e04a4b370b62ec1b5e10f1bb2d0474210dab3175d3502d20e04623b63"
       }
     }
   }

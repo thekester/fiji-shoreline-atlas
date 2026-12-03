@@ -4,12 +4,13 @@ Fiji Shoreline Atlas presents satellite-derived shoreline change along sandy bea
 
 ## Download the time series
 
-The **2 December 2026** snapshot covers **52 sites** (32 in the Naviti batch and 20 in the reviewed Fiji batch) and **1,255 transects** with FES2022 tide-corrected observations. The earliest observation in this release is 6 December 1990 and the latest is 30 November 2026.
+The **4 December 2026** snapshot covers **158 sites** (32 in the Naviti batch and 126 in the reviewed Fiji batch) and **3,604 transects** with FES2022 tide-corrected observations. The earliest observation in this release is 6 December 1990 and the latest is 1 December 2026.
 
 | Resource | Contents |
 |---|---|
-| [Data release v0.2.0](https://github.com/thekester/fiji-shoreline-atlas/releases/tag/v0.2.0) | Corrected time series, transect geometries, summaries and checksums |
+| [Data release v0.3.0](https://github.com/thekester/fiji-shoreline-atlas/releases/tag/v0.3.0) | Corrected time series, transect geometries, summaries and checksums |
 | [Previous release v0.1.0](https://github.com/thekester/fiji-shoreline-atlas/releases/tag/v0.1.0) | Initial Naviti snapshot |
+| [Previous release v0.2.0](https://github.com/thekester/fiji-shoreline-atlas/releases/tag/v0.2.0) | 2 December data snapshot |
 | [Site catalogue](data/sites.csv) | Site IDs, observation dates, transect counts and links to the atlas |
 | [Reviewed beach outlines](https://fiji.tavenel.tech/data/fiji/fiji-reviewed-sandy-bands.geojson) | The atlas inventory of 819 reviewed beach sectors across Fiji |
 
@@ -19,7 +20,7 @@ The beach inventory describes the areas mapped for review. The release contains 
 
 ## Citation and credits
 
-Avenel, T. (2026). *Fiji Shoreline Atlas, tide-corrected shoreline time series* (v0.2.0) [Data set]. [Versioned release](https://github.com/thekester/fiji-shoreline-atlas/releases/tag/v0.2.0)
+Avenel, T. (2026). *Fiji Shoreline Atlas, tide-corrected shoreline time series* (v0.3.0) [Data set]. [Versioned release](https://github.com/thekester/fiji-shoreline-atlas/releases/tag/v0.3.0)
 
 Shorelines are extracted with CoastSat by Kilian Vos and colleagues and corrected for tidal effects using FES2022. [CoastSat paper](https://doi.org/10.1016/j.envsoft.2019.104528) · [Official CoastSat portal](https://coastsat.space/)
 
