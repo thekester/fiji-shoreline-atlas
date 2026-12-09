@@ -5,6 +5,6 @@ type: dataset
 authors:
   - family-names: Avenel
     given-names: Théophile
-version: 0.4.0
-date-released: "2026-12-05"
-url: "https://github.com/thekester/fiji-shoreline-atlas/releases/tag/v0.4.0"
+version: 0.5.0
+date-released: "2026-12-09"
+url: "https://github.com/thekester/fiji-shoreline-atlas/releases/tag/v0.5.0"
