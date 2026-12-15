@@ -1,20 +1,36 @@
 # Data dictionary
 
+## Beach inventory
+
+The [reviewed beach inventory](https://fiji.tavenel.tech/data/fiji/fiji-reviewed-sandy-bands.geojson) contains 819 Polygon or MultiPolygon features in WGS 84 longitude and latitude. It maps visually reviewed sandy beach sectors. Long bands were divided into sectors with the same combined footprint, yielding 819 sectors from 803 reviewed bands.
+
+| Property | Meaning |
+|---|---|
+| `site_id` | Identifier of the mapped sector |
+| `name`, `island` | Beach or island names where available |
+| `review_status`, `review_method`, `geometry_source` | Status and provenance of the mapped outline |
+| `area_m2`, `bounding_diagonal_m` | Polygon area in square metres and bounding-box diagonal in metres |
+| `check_site_extent` | Flag for reviewing a sector's extent |
+
+Use the polygons to locate beach sectors. Shoreline positions are measured along the transect lines in each site package. The inventory includes sectors with processing still in progress.
+
 ## Site catalogue
 
 The release is a snapshot of the atlas results index. The map can show newer results as processing continues. [Live processing status](https://fiji.tavenel.tech/#progress-heading)
 
 | Column | Meaning |
 |---|---|
-| `batch` | Processing batch. `naviti` identifies the original Naviti processing sites. `reviewed` identifies validated inventory sectors in the Fiji processing batch. |
+| `batch` | Processing batch. `naviti` identifies the original Naviti processing sites. `reviewed` identifies visually reviewed inventory sectors in the Fiji processing batch. |
 | `site_id`, `name`, `island` | Atlas site identifier, beach name where recorded, and island |
 | `first_observation_utc`, `last_observation_utc` | Earliest and latest corrected observation across the site's transects, in UTC |
 | `transects_with_series`, `transects_with_trend` | Number of transects with corrected observations and number with an estimated trend |
 | `archive_path`, `atlas_url` | Directory in the ZIP archive and link to that site in the live atlas |
 
+Use `batch` and `site_id` together to identify a site package. For `reviewed` rows, join the catalogue to the inventory on `site_id`. The original `naviti` sites use the geometry of the initial processing batch. Some IDs are shared across batches and some Naviti sites overlap sectors in the reviewed inventory. Account for overlap before pooling observations or counting beaches across the two batches.
+
 ## Files for each site
 
-`series.csv` contains one row per satellite acquisition and a column per transect. The `dates` column gives timestamps with a UTC offset. Values are tide-corrected shoreline positions in metres along the transect, relative to its origin. Blank cells indicate a missing corrected observation. The atlas chart displays offsets from the mean of each transect's available positions.
+`series.csv` contains one row per satellite acquisition and a column per transect. The `dates` column gives timestamps with a UTC offset. Values are tide-corrected shoreline positions in metres along the transect, relative to its origin. Blank cells indicate a missing corrected observation. A scene can have blank values on every transect. The atlas chart displays offsets from the mean of each transect's available positions.
 
 `summary.csv` contains one row per generated transect.
 
@@ -28,18 +44,34 @@ The release is a snapshot of the atlas results index. The map can show newer res
 | `first_observation`, `last_observation` | First and last corrected observation for the transect |
 | `geometry_flag`, `qc_status` | Geometry review flag and provisional quality status |
 
-`transects.geojson` contains lines in WGS 84 longitude and latitude. Each feature's `id` matches the CSV transect ID. A line is included when that transect has at least one corrected observation. Properties include observation count, slope, trend and the `review_required` geometry flag.
+`transects.geojson` contains lines in WGS 84 longitude and latitude. Each feature's top-level `id` matches `transect_id` in the summary and the column name in the series. Join within the site package. A line is included when that transect has at least one corrected observation. Its properties are `observations` (count), `slope` (tan β), `trend` (m/year) and `review_required` (geometry flag).
+
+`snapshot.json` records the snapshot time, counts, source URLs and SHA-256 checksums for the per-site files. The release also provides a checksum for the ZIP.
 
 ## Methods and interpretation
 
-CoastSat extracts shorelines from Landsat and Sentinel-2 imagery. Shoreline positions are measured along transects. Tidal correction uses the predicted FES2022 water level divided by the estimated beach-face slope. For a land-to-sea transect, a negative fitted trend indicates landward movement. A positive trend indicates seaward movement. [CoastSat](https://github.com/kvos/CoastSat) · [Slope method](https://doi.org/10.1029/2020GL088365)
+CoastSat extracts shorelines from Landsat 5, 7, 8 and 9 and Sentinel-2 imagery accessed through Google Earth Engine. The Fiji workflow restricts extracted shorelines to a 30 m buffer around each mapped beach and generates transects at 25 m spacing along a selected reference shoreline. [CoastSat](https://github.com/kvos/CoastSat)
+
+Tidal correction adds the modelled FES2022b water level at the acquisition time divided by the estimated beach-face slope (tan β) to each raw position. The tidal prediction uses one location per site and the slope is estimated for each transect from the time series. [Slope method](https://doi.org/10.1029/2020GL088365)
 
 The FES2022 Tide product was funded by CNES, produced by LEGOS, NOVELTIS and CLS and made freely available by AVISO. [AVISO citation guidance](https://www.aviso.altimetry.fr/en/data/products/auxiliary-products/global-tide-fes/release-fes22.html)
 
 CNES, 2024. *FES2022 (Finite Element Solution) Tidal model* (Version 2024) [Data set]. CNES. [DOI 10.24400/527896/A01-2024.004](https://doi.org/10.24400/527896/A01-2024.004)
 
-The linear trend requires at least 30 corrected observations spanning at least three years. Check the observation period, geometry flag and individual positions when interpreting a trend. The map draws flagged transects with dashed lines.
+The ordinary least-squares trend requires at least 30 corrected observations spanning at least three years. A negative trend on a land-to-sea transect indicates landward movement. A positive trend indicates seaward movement. Check the orientation, observation period and individual positions when interpreting a trend. The map draws flagged transects with dashed lines. `geometry_flag=False` means the automatic geometry check raised no warning. The `qc_status` field still calls for visual review. The reported p-values are nominal values from the linear fit.
 
-The initial Naviti processing batch uses its own site geometries. Where a site has since been divided into smaller sectors in the reviewed inventory, the published series refers to the original processing site.
+## Zenodo deposit
 
-`snapshot.json` records the snapshot time, counts, source URLs and SHA-256 checksums for the per-site files. The reviewed polygon inventory is available separately. Its source credits include OpenStreetMap contributors under the Open Database License, Digital Earth Pacific and Sentinel-2. [Reviewed inventory](https://fiji.tavenel.tech/data/fiji/fiji-reviewed-sandy-bands.geojson) · [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/)
+The simplest deposit pairs a frozen copy of the beach inventory with a versioned archive of the transects and time series.
+
+| File | Contents |
+|---|---|
+| `README.md` | Dataset overview, coverage dates, how to join the files, methods, citation and the license for each part |
+| `fiji-reviewed-sandy-bands.geojson` | Beach inventory as of the deposit's snapshot date |
+| `fiji-shoreline-atlas-v1.0.zip` | Site catalogue, snapshot manifest and per-site transects, corrected series and summaries |
+
+The GitHub release packs the transects inside their site directories. Raw positions and modelled tide levels are retained as processing outputs. They can accompany the corrected series in a deposit when users need to audit the correction. The current release archive contains the corrected series.
+
+Record source credits and license terms for the beach outlines and the processing outputs separately before depositing. The inventory metadata credits OpenStreetMap contributors (ODbL), Digital Earth Pacific and Sentinel-2. Zenodo can record multiple licenses when files have different terms. [OpenStreetMap attribution and license](https://www.openstreetmap.org/copyright) · [Zenodo license guidance](https://help.zenodo.org/docs/deposit/describe-records/licenses/)
+
+The Pacific Rim and US East Coast datasets provide examples of distributing geometry alongside site time series. The CoastSeg deposit illustrates a separate, regional transect inventory. [Pacific Rim](https://zenodo.org/records/18368941) · [US East Coast](https://zenodo.org/records/18435286) · [CoastSeg](https://zenodo.org/records/11390980)

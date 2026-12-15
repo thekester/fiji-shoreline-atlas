@@ -2,7 +2,7 @@
 
 Fiji Shoreline Atlas presents satellite-derived shoreline change along sandy beaches in Fiji. It is an independent research project by Théophile Avenel. [Explore the atlas](https://fiji.tavenel.tech/)
 
-## Download the time series
+## Download the data
 
 The **13 December 2026** snapshot covers **686 sites** (32 in the Naviti batch and 654 in the reviewed Fiji batch) and **12,722 transects** with FES2022 tide-corrected observations. The earliest observation in this release is 6 December 1990 and the latest is 11 December 2026.
 
@@ -20,7 +20,9 @@ The **13 December 2026** snapshot covers **686 sites** (32 in the Naviti batch a
 
 Find a site in the catalogue, then open its `archive_path` inside the ZIP. Each site directory contains `series.csv`, `summary.csv` and `transects.geojson`. [Data dictionary](DATA.md) · [White Sandy Beach example](https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-263581819)
 
-The beach inventory describes the areas mapped for review. The release contains the time series available when the snapshot was taken. The results are provisional. Check the observation counts and geometry flags before using trends in an analysis.
+The inventory maps sandy beach sectors across the archipelago. The release includes the sectors processed by the snapshot date and a separate set of original Naviti sites. Use `batch` and `site_id` together to identify a result and check for overlap between the batches before counting beaches.
+
+The positions and trends are provisional satellite estimates. Check observation coverage and transect geometry before using them in an analysis.
 
 ## Citation and credits
 
