@@ -2,6 +2,12 @@
 
 Fiji Shoreline Atlas presents satellite-derived shoreline change along selected sandy beaches in Fiji and Wallis and Futuna. It is an independent research project by Théophile Avenel. [Explore the atlas](https://fiji.tavenel.tech/)
 
+## Study coverage
+
+![Map of 809 reviewed beach sectors in Fiji, with a Rotuma inset and transect bearings by region](figures/fiji-coverage.png)
+
+The figure shows the Fiji coverage of the v1.0 dataset. The download below is the v0.7.0 release.
+
 ## Download the data
 
 The **13 December 2026** snapshot covers **686 site packages** and **12,722 transects** with FES2022 tide-corrected observations. Fiji accounts for 676 packages and 12,348 transects, including the original Naviti batch. Wallis and Futuna accounts for 10 packages and 374 transects. Observations span 6 December 1990 to 11 December 2026 (UTC).
