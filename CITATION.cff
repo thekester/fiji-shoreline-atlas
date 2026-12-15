@@ -5,6 +5,7 @@ type: dataset
 authors:
   - family-names: Avenel
     given-names: Théophile
+    orcid: "https://orcid.org/0009-0002-7905-2825"
 version: 0.7.0
 date-released: "2026-12-13"
 url: "https://github.com/thekester/fiji-shoreline-atlas/releases/tag/v0.7.0"
