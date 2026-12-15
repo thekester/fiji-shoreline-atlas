@@ -1,11 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this data snapshot, please cite the versioned release."
+message: "If you use this dataset, please cite the versioned Zenodo release."
 title: "Fiji Shoreline Atlas, tide-corrected shoreline time series"
 type: dataset
 authors:
   - family-names: Avenel
     given-names: Théophile
     orcid: "https://orcid.org/0009-0002-7905-2825"
-version: 0.7.0
-date-released: "2026-12-13"
-url: "https://github.com/thekester/fiji-shoreline-atlas/releases/tag/v0.7.0"
+version: "1.0"
+date-released: "2026-12-15"
+doi: "10.5281/zenodo.25239801"
+url: "https://zenodo.org/records/25239801"

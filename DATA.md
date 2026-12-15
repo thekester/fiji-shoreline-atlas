@@ -60,18 +60,19 @@ CNES, 2024. *FES2022 (Finite Element Solution) Tidal model* (Version 2024) [Data
 
 The ordinary least-squares trend requires at least 30 corrected observations spanning at least three years. A negative trend on a land-to-sea transect indicates landward movement. A positive trend indicates seaward movement. Check the orientation, observation period and individual positions when interpreting a trend. The map draws flagged transects with dashed lines. `geometry_flag=False` means the automatic geometry check raised no warning. The `qc_status` field still calls for visual review. The reported p-values are nominal values from the linear fit.
 
-## Zenodo deposit
+## Zenodo release
 
-The simplest deposit pairs a frozen copy of the beach inventory with a versioned archive of the transects and time series.
+Version 1.0 pairs the frozen beach inventory with an archive of the transects and corrected time series. Use the catalogue included in the ZIP for this version. [Zenodo v1.0](https://doi.org/10.5281/zenodo.25239801)
 
 | File | Contents |
 |---|---|
 | `README.md` | Dataset overview, coverage dates, how to join the files, methods, citation and the license for each part |
 | `fiji-reviewed-sandy-bands.geojson` | Reviewed beach inventory for Fiji and Wallis and Futuna |
 | `fiji-shoreline-atlas-v1.0.zip` | Site catalogue, snapshot manifest and per-site transects, corrected series and summaries |
+| `map.png` | Fiji coverage and transect bearings |
 
-The GitHub release packs the transects inside their site directories. Raw positions and modelled tide levels are retained as processing outputs. They can accompany the corrected series in a deposit when users need to audit the correction. The current release archive contains the corrected series.
+The ZIP packs the transects and corrected series inside their site directories. Raw positions and modelled tide levels are retained as processing outputs.
 
-Record source credits and license terms for the beach outlines and the processing outputs separately before depositing. The inventory metadata credits OpenStreetMap contributors (ODbL), Digital Earth Pacific and Sentinel-2. Zenodo can record multiple licenses when files have different terms. [OpenStreetMap attribution and license](https://www.openstreetmap.org/copyright) · [Zenodo license guidance](https://help.zenodo.org/docs/deposit/describe-records/licenses/)
+The Zenodo README specifies the scope of CC BY 4.0 for original contributions and ODbL 1.0 for the beach inventory database. The inventory metadata credits OpenStreetMap contributors, Digital Earth Pacific and Sentinel-2. [OpenStreetMap attribution and license](https://www.openstreetmap.org/copyright)
 
 The Pacific Rim and US East Coast datasets provide examples of distributing geometry alongside site time series. The CoastSeg deposit illustrates a separate, regional transect inventory. [Pacific Rim](https://zenodo.org/records/18368941) · [US East Coast](https://zenodo.org/records/18435286) · [CoastSeg](https://zenodo.org/records/11390980)
