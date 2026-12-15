@@ -1,10 +1,10 @@
 # Fiji Shoreline Atlas
 
-Fiji Shoreline Atlas presents satellite-derived shoreline change along sandy beaches in Fiji. It is an independent research project by Théophile Avenel. [Explore the atlas](https://fiji.tavenel.tech/)
+Fiji Shoreline Atlas presents satellite-derived shoreline change along selected sandy beaches in Fiji and Wallis and Futuna. It is an independent research project by Théophile Avenel. [Explore the atlas](https://fiji.tavenel.tech/)
 
 ## Download the data
 
-The **13 December 2026** snapshot covers **686 sites** (32 in the Naviti batch and 654 in the reviewed Fiji batch) and **12,722 transects** with FES2022 tide-corrected observations. The earliest observation in this release is 6 December 1990 and the latest is 11 December 2026.
+The **13 December 2026** snapshot covers **686 site packages** and **12,722 transects** with FES2022 tide-corrected observations. Fiji accounts for 676 packages and 12,348 transects, including the original Naviti batch. Wallis and Futuna accounts for 10 packages and 374 transects. Observations span 6 December 1990 to 11 December 2026 (UTC).
 
 | Resource | Contents |
 |---|---|
@@ -16,11 +16,11 @@ The **13 December 2026** snapshot covers **686 sites** (32 in the Naviti batch a
 | [Previous release v0.5.0](https://github.com/thekester/fiji-shoreline-atlas/releases/tag/v0.5.0) | 9 December data snapshot |
 | [Previous release v0.6.0](https://github.com/thekester/fiji-shoreline-atlas/releases/tag/v0.6.0) | 10 December data snapshot |
 | [Site catalogue](data/sites.csv) | Site IDs, observation dates, transect counts and links to the atlas |
-| [Reviewed beach outlines](https://fiji.tavenel.tech/data/fiji/fiji-reviewed-sandy-bands.geojson) | The atlas inventory of 819 reviewed beach sectors across Fiji |
+| [Reviewed beach outlines](https://fiji.tavenel.tech/data/fiji/fiji-reviewed-sandy-bands.geojson) | 809 reviewed beach sectors in Fiji and 10 in Wallis and Futuna |
 
 Find a site in the catalogue, then open its `archive_path` inside the ZIP. Each site directory contains `series.csv`, `summary.csv` and `transects.geojson`. [Data dictionary](DATA.md) · [White Sandy Beach example](https://fiji.tavenel.tech/?vue=fes2022&site=naviti%2Ffji-osm-263581819)
 
-The inventory maps sandy beach sectors across the archipelago. The release includes the sectors processed by the snapshot date and a separate set of original Naviti sites. Use `batch` and `site_id` together to identify a result and check for overlap between the batches before counting beaches.
+The release includes the sectors processed by the snapshot date and the original Naviti sites. Use `batch` and `site_id` together to identify a result and check for overlap between the batches before counting beaches.
 
 The positions and trends are provisional satellite estimates. Check observation coverage and transect geometry before using them in an analysis.
 

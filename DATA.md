@@ -2,7 +2,7 @@
 
 ## Beach inventory
 
-The [reviewed beach inventory](https://fiji.tavenel.tech/data/fiji/fiji-reviewed-sandy-bands.geojson) contains 819 Polygon or MultiPolygon features in WGS 84 longitude and latitude. It maps visually reviewed sandy beach sectors. Long bands were divided into sectors with the same combined footprint, yielding 819 sectors from 803 reviewed bands.
+The reviewed beach inventory contains 819 visually reviewed sectors in WGS 84 longitude and latitude. It includes 809 sectors in Fiji and 10 in Wallis and Futuna. Long bands were divided into sectors with the same combined footprint, yielding 819 Polygon or MultiPolygon features from 803 reviewed bands. [Reviewed beach inventory](https://fiji.tavenel.tech/data/fiji/fiji-reviewed-sandy-bands.geojson)
 
 | Property | Meaning |
 |---|---|
@@ -20,7 +20,7 @@ The release is a snapshot of the atlas results index. The map can show newer res
 
 | Column | Meaning |
 |---|---|
-| `batch` | Processing batch. `naviti` identifies the original Naviti processing sites. `reviewed` identifies visually reviewed inventory sectors in the Fiji processing batch. |
+| `batch` | Processing batch. `naviti` identifies the original Naviti processing sites. `reviewed` identifies visually reviewed inventory sectors in Fiji and Wallis and Futuna. |
 | `site_id`, `name`, `island` | Atlas site identifier, beach name where recorded, and island |
 | `first_observation_utc`, `last_observation_utc` | Earliest and latest corrected observation across the site's transects, in UTC |
 | `transects_with_series`, `transects_with_trend` | Number of transects with corrected observations and number with an estimated trend |
@@ -67,7 +67,7 @@ The simplest deposit pairs a frozen copy of the beach inventory with a versioned
 | File | Contents |
 |---|---|
 | `README.md` | Dataset overview, coverage dates, how to join the files, methods, citation and the license for each part |
-| `fiji-reviewed-sandy-bands.geojson` | Beach inventory as of the deposit's snapshot date |
+| `fiji-reviewed-sandy-bands.geojson` | Reviewed beach inventory for Fiji and Wallis and Futuna |
 | `fiji-shoreline-atlas-v1.0.zip` | Site catalogue, snapshot manifest and per-site transects, corrected series and summaries |
 
 The GitHub release packs the transects inside their site directories. Raw positions and modelled tide levels are retained as processing outputs. They can accompany the corrected series in a deposit when users need to audit the correction. The current release archive contains the corrected series.
